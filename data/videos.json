@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-18T21:28:14+00:00",
+ "updated": "2026-11-25T22:35:26+00:00",
  "tracked": 250,
  "videos": [
   {
@@ -36,7 +36,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "9_JoA-AflTw",
@@ -387,6 +388,42 @@
    "dominant": false
   },
   {
+   "id": "w80D5WuT7CE",
+   "title": "Guymon announces interest in proposed nuclear energy hub to boost economy",
+   "channel": "KOCO 5 News",
+   "published": "2026-11-22",
+   "url": "https://www.youtube.com/watch?v=w80D5WuT7CE",
+   "topics": [
+    "nuclear"
+   ],
+   "counties": [],
+   "states": [
+    "Oklahoma"
+   ],
+   "towns": [
+    "Guymon"
+   ],
+   "local_because": [
+    "town named",
+    "state named",
+    "broadcast call letters"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "national"
+   ],
+   "score": 8,
+   "first_seen": "2026-11-25",
+   "comments": 0,
+   "matched_on": {
+    "phrase": "nuclear",
+    "in": "title"
+   },
+   "comments_held": 0,
+   "comment_share": 0.0,
+   "dominant": false
+  },
+  {
    "id": "TpZQC1x1Hl4",
    "title": "Yukon man accused of stealing copper from storm-damaged power lines",
    "channel": "KOCO 5 News",
@@ -422,7 +459,7 @@
     "in": "title"
    },
    "comments_held": 12,
-   "comment_share": 0.003,
+   "comment_share": 0.004,
    "dominant": false,
    "unverified": false
   },
@@ -450,11 +487,15 @@
    "elsewhere": false,
    "found_by": [
     "Bethany",
+    "Choctaw",
     "Del City",
     "Edmond",
+    "El Reno",
+    "Guthrie",
     "Midwest City",
     "Moore",
     "Mustang",
+    "Newcastle",
     "Norman",
     "Oklahoma City",
     "Shawnee",
@@ -469,7 +510,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "BmNWDG6SU7Y",
@@ -495,11 +537,15 @@
    "elsewhere": false,
    "found_by": [
     "Bethany",
+    "Choctaw",
     "Del City",
     "Edmond",
+    "El Reno",
+    "Guthrie",
     "Midwest City",
     "Moore",
     "Mustang",
+    "Newcastle",
     "Norman",
     "Oklahoma City",
     "Shawnee",
@@ -514,7 +560,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "DgrZcARaOUE",
@@ -689,6 +736,7 @@
     "Grady County",
     "McClain County",
     "Moore",
+    "Newcastle",
     "Norman",
     "Pottawatomie County",
     "Shawnee"
@@ -728,7 +776,9 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Blanchard",
     "Moore",
+    "Newcastle",
     "Norman",
     "Shawnee",
     "Stillwater"
@@ -743,7 +793,8 @@
    "comments_off": true,
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "tQrz6_MZzb4",
@@ -768,7 +819,9 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Blanchard",
     "Moore",
+    "Newcastle",
     "Norman",
     "Shawnee"
    ],
@@ -781,7 +834,8 @@
    },
    "comments_held": 3,
    "comment_share": 0.001,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "pHJvOkCzO_0",
@@ -806,6 +860,7 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Newcastle",
     "Shawnee"
    ],
    "score": 8,
@@ -817,7 +872,8 @@
    },
    "comments_held": 10,
    "comment_share": 0.003,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "X7chBhlonhA",
@@ -955,6 +1011,42 @@
    "dominant": false
   },
   {
+   "id": "KUZ_AZDsAcc",
+   "title": "Geothermal expansion in Texas a potential &#39;game changer&#39;",
+   "channel": "KXAN",
+   "published": "2025-05-07",
+   "url": "https://www.youtube.com/watch?v=KUZ_AZDsAcc",
+   "topics": [
+    "geothermal"
+   ],
+   "counties": [
+    "East Travis County"
+   ],
+   "states": [
+    "Texas"
+   ],
+   "towns": [],
+   "local_because": [
+    "county named elsewhere",
+    "state named",
+    "broadcast call letters"
+   ],
+   "elsewhere": true,
+   "found_by": [
+    "national"
+   ],
+   "score": 8,
+   "first_seen": "2026-11-25",
+   "comments": 0,
+   "matched_on": {
+    "phrase": "geothermal",
+    "in": "title"
+   },
+   "comments_held": 0,
+   "comment_share": 0.0,
+   "dominant": false
+  },
+  {
    "id": "_Pzi8OpsuPI",
    "title": "Downed power lines closes part of westbound I-240 in Oklahoma City",
    "channel": "KOCO 5 News",
@@ -979,9 +1071,11 @@
    "found_by": [
     "Bethany",
     "Canadian County",
+    "Choctaw",
     "Cleveland County",
     "Edmond",
     "Grady County",
+    "Guthrie",
     "Kingfisher County",
     "Lincoln County",
     "Logan County",
@@ -989,6 +1083,7 @@
     "Midwest City",
     "Moore",
     "Mustang",
+    "Newcastle",
     "Norman",
     "Oklahoma County",
     "Payne County",
@@ -1116,8 +1211,10 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Catoosa",
     "Claremore",
     "Owasso",
+    "Pryor",
     "Tulsa"
    ],
    "score": 8,
@@ -1129,7 +1226,8 @@
    },
    "comments_held": 13,
    "comment_share": 0.004,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "r46C43PwSso",
@@ -1163,7 +1261,11 @@
    "unverified": false,
    "comments_held": 1,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "matched_on": {
+    "phrase": "wind turbine",
+    "in": "title"
+   }
   },
   {
    "id": "nqmYfrTkug8",
@@ -1339,7 +1441,48 @@
     "in": "title"
    },
    "comments_held": 19,
-   "comment_share": 0.005,
+   "comment_share": 0.006,
+   "dominant": false
+  },
+  {
+   "id": "YjGltoL86fk",
+   "title": "18 earthquakes in Oklahoma City metro within past 24 hours, agencies investigate #okc #shorts",
+   "channel": "KOKH - FOX 25",
+   "published": "2024-01-14",
+   "url": "https://www.youtube.com/watch?v=YjGltoL86fk",
+   "topics": [
+    "disposal_seismicity"
+   ],
+   "counties": [],
+   "states": [
+    "Oklahoma"
+   ],
+   "towns": [
+    "Oklahoma City"
+   ],
+   "local_because": [
+    "town named",
+    "state named",
+    "broadcast call letters"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "Guthrie",
+    "Kingfisher County",
+    "Lincoln County",
+    "Logan County",
+    "Payne County",
+    "Stillwater"
+   ],
+   "score": 8,
+   "first_seen": "2026-11-25",
+   "comments": 1,
+   "matched_on": {
+    "phrase": "earthquake",
+    "in": "title"
+   },
+   "comments_held": 1,
+   "comment_share": 0.0,
    "dominant": false
   },
   {
@@ -1365,10 +1508,10 @@
    ],
    "score": 7,
    "first_seen": "2026-09-16",
-   "comments": 28,
+   "comments": 26,
    "unverified": false,
    "comments_held": 28,
-   "comment_share": 0.008,
+   "comment_share": 0.009,
    "dominant": false
   },
   {
@@ -1471,7 +1614,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "P1ya_FtMYds",
@@ -1505,7 +1649,8 @@
    },
    "comments_held": 2,
    "comment_share": 0.001,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "0_VBFiGWI88",
@@ -1527,6 +1672,7 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Newcastle",
     "Norman",
     "Shawnee"
    ],
@@ -1540,7 +1686,8 @@
    "comments_off": true,
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "iqdMAKVffsk",
@@ -1562,6 +1709,7 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Ada",
     "Delaware County"
    ],
    "score": 7,
@@ -1646,7 +1794,8 @@
    },
    "comments_held": 1,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "StODKHSlMDs",
@@ -1741,11 +1890,16 @@
    "elsewhere": false,
    "found_by": [
     "Bixby",
+    "Catoosa",
     "Claremore",
+    "Collinsville",
+    "Coweta",
+    "Glenpool",
     "Jenks",
     "Oklahoma City",
     "Owasso",
     "Sapulpa",
+    "Skiatook",
     "Tulsa"
    ],
    "score": 7,
@@ -1757,7 +1911,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "GXID36ZSGVw",
@@ -2018,7 +2173,8 @@
    "comments_off": true,
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "M9hfS09MH8Q",
@@ -2081,7 +2237,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "mrujCH09OXA",
@@ -2139,7 +2296,9 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Collinsville",
     "Owasso",
+    "Skiatook",
     "Tulsa"
    ],
    "score": 7,
@@ -2151,7 +2310,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "T6I58RQ-54E",
@@ -2300,7 +2460,9 @@
    "elsewhere": false,
    "found_by": [
     "Bixby",
+    "Coweta",
     "Creek County",
+    "Glenpool",
     "Jenks",
     "Lincoln County",
     "Muskogee County",
@@ -2312,6 +2474,7 @@
     "Pottawatomie County",
     "Sapulpa",
     "Seminole County",
+    "Skiatook",
     "Tulsa",
     "Wagoner County"
    ],
@@ -2456,6 +2619,7 @@
    "found_by": [
     "Bethany",
     "Edmond",
+    "Guthrie",
     "Midwest City",
     "Moore",
     "Norman",
@@ -2471,7 +2635,8 @@
    "comments_off": true,
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "2b1DliyJ6Q0",
@@ -2507,7 +2672,8 @@
    "comments_off": true,
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "ut2HsVelQJY",
@@ -2541,7 +2707,8 @@
    "comments_off": true,
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "5W9Dbv74Tc0",
@@ -2601,6 +2768,7 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Catoosa",
     "Claremore",
     "Owasso",
     "Tulsa"
@@ -2614,7 +2782,8 @@
    },
    "comments_held": 2,
    "comment_share": 0.001,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "7wCvvABfeLk",
@@ -2636,6 +2805,7 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Catoosa",
     "Claremore",
     "Owasso",
     "Tulsa"
@@ -2648,8 +2818,9 @@
     "in": "title"
    },
    "comments_held": 5,
-   "comment_share": 0.001,
-   "dominant": false
+   "comment_share": 0.002,
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "-HejXmGfAnw",
@@ -2671,6 +2842,7 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Catoosa",
     "Claremore",
     "Owasso"
    ],
@@ -2683,7 +2855,8 @@
    },
    "comments_held": 3,
    "comment_share": 0.001,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "C3TtkoWAqIQ",
@@ -2706,9 +2879,12 @@
    "elsewhere": false,
    "found_by": [
     "Bethany",
+    "Choctaw",
+    "Guthrie",
     "Midwest City",
     "Moore",
     "Mustang",
+    "Newcastle",
     "Norman",
     "Shawnee",
     "Yukon"
@@ -2723,7 +2899,8 @@
    "comments_off": true,
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "twGNKwxYBUI",
@@ -2825,6 +3002,41 @@
    "dominant": false
   },
   {
+   "id": "T7bTS2T8KMQ",
+   "title": "A power line ripped the hood off this armored truck #shorts #stormchasers #dominator2",
+   "channel": "Intercept Stories",
+   "published": "2026-11-19",
+   "url": "https://www.youtube.com/watch?v=T7bTS2T8KMQ",
+   "topics": [
+    "transmission"
+   ],
+   "counties": [],
+   "states": [
+    "Oklahoma"
+   ],
+   "towns": [
+    "El Reno"
+   ],
+   "local_because": [
+    "town named",
+    "state named"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "El Reno"
+   ],
+   "score": 6,
+   "first_seen": "2026-11-25",
+   "comments": 1,
+   "matched_on": {
+    "phrase": "power line",
+    "in": "title"
+   },
+   "comments_held": 1,
+   "comment_share": 0.0,
+   "dominant": false
+  },
+  {
    "id": "WkXvXZXDuE4",
    "title": "New Oklahoma transmission line would damage family&#39;s land, legacy, landowner says",
    "channel": "The Oklahoman",
@@ -2860,6 +3072,41 @@
    "unverified": false
   },
   {
+   "id": "kUdMRnSeJoo",
+   "title": "Huge Cottonwood Over House &amp; Power Lines | Gerty, OK Tree Removal",
+   "channel": "Fry Brothers Tree Services McAlester",
+   "published": "2026-10-25",
+   "url": "https://www.youtube.com/watch?v=kUdMRnSeJoo",
+   "topics": [
+    "transmission"
+   ],
+   "counties": [],
+   "states": [
+    "Oklahoma"
+   ],
+   "towns": [
+    "McAlester"
+   ],
+   "local_because": [
+    "town named",
+    "state named"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "McAlester"
+   ],
+   "score": 6,
+   "first_seen": "2026-11-25",
+   "comments": 1,
+   "matched_on": {
+    "phrase": "power line",
+    "in": "title"
+   },
+   "comments_held": 1,
+   "comment_share": 0.0,
+   "dominant": false
+  },
+  {
    "id": "lFiocnhKshQ",
    "title": "Directional Boring in Guthrie OK: 385 ft Through Sandstone, 4 Inch HDPE Under Two Creeks and a Dam",
    "channel": "Trinity Boring Solutions",
@@ -2887,6 +3134,7 @@
     "Cleveland County",
     "Creek County",
     "Edmond",
+    "Guthrie",
     "Kingfisher County",
     "Logan County",
     "Marshall County",
@@ -2936,8 +3184,8 @@
     "phrase": "nuclear",
     "in": "title"
    },
-   "comments_held": 32,
-   "comment_share": 0.009,
+   "comments_held": 31,
+   "comment_share": 0.01,
    "dominant": false
   },
   {
@@ -3041,7 +3289,7 @@
     "in": "title"
    },
    "comments_held": 5,
-   "comment_share": 0.001,
+   "comment_share": 0.002,
    "dominant": false
   },
   {
@@ -3108,7 +3356,7 @@
     "in": "title"
    },
    "comments_held": 15,
-   "comment_share": 0.004,
+   "comment_share": 0.005,
    "dominant": false,
    "unverified": false
   },
@@ -3139,7 +3387,7 @@
    "comments": 11,
    "unverified": false,
    "comments_held": 12,
-   "comment_share": 0.003,
+   "comment_share": 0.004,
    "dominant": false,
    "matched_on": {
     "phrase": "nuclear",
@@ -3199,8 +3447,10 @@
    "elsewhere": false,
    "found_by": [
     "Bethany",
+    "Choctaw",
     "Moore",
-    "Mustang"
+    "Mustang",
+    "Newcastle"
    ],
    "score": 6,
    "first_seen": "2026-11-18",
@@ -3211,7 +3461,8 @@
    },
    "comments_held": 1,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "ITWfbwxME_o",
@@ -3237,6 +3488,7 @@
    "found_by": [
     "Tulsa",
     "Tulsa County",
+    "Wagoner",
     "Wagoner County"
    ],
    "score": 6,
@@ -3248,7 +3500,8 @@
    },
    "comments_held": 1,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "k8wJ-oRlivQ",
@@ -3280,7 +3533,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "Qy4iCrGYE2I",
@@ -3352,6 +3606,40 @@
    "unverified": false,
    "comments_held": 0,
    "comment_share": 0.0,
+   "dominant": false
+  },
+  {
+   "id": "LJZSabtexbY",
+   "title": "Three Earthquakes Just Outside the Coastal Bend",
+   "channel": "KIII 3 News",
+   "published": "2026-04-09",
+   "url": "https://www.youtube.com/watch?v=LJZSabtexbY",
+   "topics": [
+    "disposal_seismicity"
+   ],
+   "counties": [],
+   "states": [
+    "Texas"
+   ],
+   "towns": [],
+   "local_because": [
+    "state named",
+    "broadcast call letters"
+   ],
+   "elsewhere": true,
+   "found_by": [
+    "Pawnee",
+    "Pawnee County"
+   ],
+   "score": 6,
+   "first_seen": "2026-11-25",
+   "comments": 7,
+   "matched_on": {
+    "phrase": "earthquake",
+    "in": "title"
+   },
+   "comments_held": 7,
+   "comment_share": 0.002,
    "dominant": false
   },
   {
@@ -3506,7 +3794,11 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Blanchard",
+    "Choctaw",
     "Edmond",
+    "Guthrie",
+    "Guymon",
     "Midwest City",
     "Moore",
     "Norman",
@@ -3521,7 +3813,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "9FwD8AvLfpA",
@@ -3545,6 +3838,7 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Newcastle",
     "Norman"
    ],
    "score": 6,
@@ -3556,7 +3850,8 @@
    },
    "comments_held": 1,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "qn0ed6pDsxI",
@@ -3580,6 +3875,7 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Newcastle",
     "Shawnee"
    ],
    "score": 6,
@@ -3591,7 +3887,8 @@
    },
    "comments_held": 1,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "KRglsrX9kc4",
@@ -3777,6 +4074,36 @@
    "dominant": false
   },
   {
+   "id": "Xl1QmPF6TYE",
+   "title": "Community meeting in Tuscola outlines legal options for proposed high-voltage line",
+   "channel": "KTXS News",
+   "published": "2026-02-27",
+   "url": "https://www.youtube.com/watch?v=Xl1QmPF6TYE",
+   "topics": [
+    "transmission"
+   ],
+   "counties": [],
+   "states": [],
+   "towns": [],
+   "local_because": [
+    "broadcast call letters"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "Durant"
+   ],
+   "score": 6,
+   "first_seen": "2026-11-25",
+   "comments": 0,
+   "matched_on": {
+    "phrase": "transmission line",
+    "in": "description"
+   },
+   "comments_held": 0,
+   "comment_share": 0.0,
+   "dominant": false
+  },
+  {
    "id": "Mdle0nFyaVo",
    "title": "Climbing Wind Turbines for a Living in Woodward, OK | Good Jobs",
    "channel": "GoodPower",
@@ -3905,7 +4232,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "yaRk47FD0jU",
@@ -3938,7 +4266,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "9o3739QpRw4",
@@ -3964,6 +4293,7 @@
    "found_by": [
     "Del City",
     "Moore",
+    "Newcastle",
     "Norman"
    ],
    "score": 6,
@@ -3975,7 +4305,8 @@
    },
    "comments_held": 1,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "NGCLSBB7pus",
@@ -4007,7 +4338,7 @@
     "in": "title"
    },
    "comments_held": 8,
-   "comment_share": 0.002,
+   "comment_share": 0.003,
    "dominant": false,
    "unverified": false
   },
@@ -4072,11 +4403,16 @@
    "elsewhere": false,
    "found_by": [
     "Bixby",
+    "Catoosa",
     "Claremore",
+    "Collinsville",
+    "Coweta",
+    "Glenpool",
     "Jenks",
     "Oklahoma City",
     "Owasso",
     "Sapulpa",
+    "Skiatook",
     "Tulsa"
    ],
    "score": 6,
@@ -4088,6 +4424,46 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
+   "dominant": false,
+   "unverified": false
+  },
+  {
+   "id": "mbV2YGbvkeU",
+   "title": "Saltwater Leak in Caddo County Linked to Disposal Well, Killing Livestock and Wildlife",
+   "channel": "Oklahoma's Own",
+   "published": "2025-09-23",
+   "url": "https://www.youtube.com/watch?v=mbV2YGbvkeU",
+   "topics": [
+    "disposal_seismicity"
+   ],
+   "counties": [
+    "Caddo County"
+   ],
+   "states": [
+    "Oklahoma"
+   ],
+   "towns": [],
+   "local_because": [
+    "county named",
+    "state named"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "Guthrie",
+    "Kingfisher County",
+    "Lincoln County",
+    "Logan County",
+    "Payne County"
+   ],
+   "score": 6,
+   "first_seen": "2026-11-25",
+   "comments": 3,
+   "matched_on": {
+    "phrase": "disposal well",
+    "in": "title"
+   },
+   "comments_held": 3,
+   "comment_share": 0.001,
    "dominant": false
   },
   {
@@ -4252,7 +4628,7 @@
     "in": "title"
    },
    "comments_held": 29,
-   "comment_share": 0.008,
+   "comment_share": 0.009,
    "dominant": false
   },
   {
@@ -4331,6 +4707,41 @@
    "unverified": false
   },
   {
+   "id": "myXIBvFL8Ro",
+   "title": "Power lines down Extreme wind advisory Skiatook Oklahoma without Power",
+   "channel": "Oklahoma mudlarker",
+   "published": "2025-05-19",
+   "url": "https://www.youtube.com/watch?v=myXIBvFL8Ro",
+   "topics": [
+    "transmission"
+   ],
+   "counties": [],
+   "states": [
+    "Oklahoma"
+   ],
+   "towns": [
+    "Skiatook"
+   ],
+   "local_because": [
+    "town named",
+    "state named"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "Skiatook"
+   ],
+   "score": 6,
+   "first_seen": "2026-11-25",
+   "comments": 3,
+   "matched_on": {
+    "phrase": "power line",
+    "in": "title"
+   },
+   "comments_held": 3,
+   "comment_share": 0.001,
+   "dominant": false
+  },
+  {
    "id": "LX3PiVa7pvc",
    "title": "Geothermal Energy: Innovations, Economics, and the Role of Oil &amp; Gas Experts.&quot; By Greg Leveille",
    "channel": "API OKC American Petroleum Institute Oklahoma City",
@@ -4360,7 +4771,11 @@
    "unverified": false,
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "matched_on": {
+    "phrase": "geothermal",
+    "in": "title"
+   }
   },
   {
    "id": "DuqwtvNUk4E",
@@ -4526,6 +4941,7 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Alfalfa County",
     "Enid",
     "Noble County",
     "Oklahoma County"
@@ -4536,7 +4952,11 @@
    "unverified": false,
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "matched_on": {
+    "phrase": "solar farm",
+    "in": "title"
+   }
   },
   {
    "id": "JfIv5zpt_i4",
@@ -4597,7 +5017,7 @@
    "comments": 5,
    "unverified": false,
    "comments_held": 5,
-   "comment_share": 0.001,
+   "comment_share": 0.002,
    "dominant": false
   },
   {
@@ -4774,7 +5194,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "bAyh3yS4O6g",
@@ -5020,7 +5441,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "nd_8bHH6wbk",
@@ -5044,7 +5466,8 @@
    ],
    "elsewhere": false,
    "found_by": [
-    "Edmond"
+    "Edmond",
+    "Guthrie"
    ],
    "score": 6,
    "first_seen": "2026-11-18",
@@ -5055,7 +5478,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "ypt5StCtdm0",
@@ -5122,7 +5546,8 @@
    },
    "comments_held": 1,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "bb1bhrbJAa4",
@@ -5147,6 +5572,7 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Guthrie",
     "Shawnee"
    ],
    "score": 6,
@@ -5159,7 +5585,8 @@
    "comments_off": true,
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "ka1ea_yXzvE",
@@ -5194,7 +5621,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "VdOO772eS9Q",
@@ -5232,6 +5660,40 @@
    "dominant": false
   },
   {
+   "id": "ZU1Js_ez8p4",
+   "title": "Another large earthquake hits OKC metro",
+   "channel": "KOCO 5 News",
+   "published": "2024-01-14",
+   "url": "https://www.youtube.com/watch?v=ZU1Js_ez8p4",
+   "topics": [
+    "disposal_seismicity"
+   ],
+   "counties": [],
+   "states": [
+    "Oklahoma"
+   ],
+   "towns": [],
+   "local_because": [
+    "state named",
+    "broadcast call letters"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "Guthrie"
+   ],
+   "score": 6,
+   "first_seen": "2026-11-25",
+   "comments": 0,
+   "matched_on": {
+    "phrase": "earthquake",
+    "in": "title"
+   },
+   "comments_off": true,
+   "comments_held": 0,
+   "comment_share": 0.0,
+   "dominant": false
+  },
+  {
    "id": "tQMNHWW0qcY",
    "title": "Oklahoma Judge Orders 84 Turbine Wind Farm To Be Removed",
    "channel": "Farm Journal",
@@ -5253,6 +5715,7 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Caddo County",
     "Cimarron County",
     "Delaware County",
     "Oklahoma County",
@@ -5260,11 +5723,15 @@
    ],
    "score": 6,
    "first_seen": "2026-09-16",
-   "comments": 628,
+   "comments": 627,
    "unverified": false,
-   "comments_held": 643,
-   "comment_share": 0.183,
-   "dominant": true
+   "comments_held": 642,
+   "comment_share": 0.208,
+   "dominant": true,
+   "matched_on": {
+    "phrase": "wind farm",
+    "in": "title"
+   }
   },
   {
    "id": "aw5o-D01d_M",
@@ -5285,6 +5752,7 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Guymon",
     "Oklahoma City"
    ],
    "score": 5,
@@ -5296,7 +5764,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "PTj28O_GB9I",
@@ -5326,7 +5795,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "R3E1T49MKOA",
@@ -5347,6 +5817,8 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Ada",
+    "McAlester",
     "Muskogee"
    ],
    "score": 5,
@@ -5358,7 +5830,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "89uDjx32BQY",
@@ -5390,8 +5863,8 @@
     "phrase": "irrigation canal",
     "in": "title"
    },
-   "comments_held": 960,
-   "comment_share": 0.274,
+   "comments_held": 982,
+   "comment_share": 0.318,
    "dominant": true
   },
   {
@@ -5421,8 +5894,9 @@
     "in": "title"
    },
    "comments_held": 83,
-   "comment_share": 0.024,
-   "dominant": false
+   "comment_share": 0.027,
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "ASysBYwBOFY",
@@ -5451,8 +5925,9 @@
     "in": "title"
    },
    "comments_held": 15,
-   "comment_share": 0.004,
-   "dominant": false
+   "comment_share": 0.005,
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "WvAuQNEiOz4",
@@ -5491,6 +5966,38 @@
    "dominant": false
   },
   {
+   "id": "T0ke-CnobKY",
+   "title": "During the 2013 El Reno tornado, downed power lines snagged and launched the hood off Dominator 2.",
+   "channel": "Storm Pattern",
+   "published": "2026-08-27",
+   "url": "https://www.youtube.com/watch?v=T0ke-CnobKY",
+   "topics": [
+    "transmission"
+   ],
+   "counties": [],
+   "states": [],
+   "towns": [
+    "El Reno"
+   ],
+   "local_because": [
+    "town named"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "El Reno"
+   ],
+   "score": 5,
+   "first_seen": "2026-11-25",
+   "comments": 6,
+   "matched_on": {
+    "phrase": "power line",
+    "in": "title"
+   },
+   "comments_held": 6,
+   "comment_share": 0.002,
+   "dominant": false
+  },
+  {
    "id": "GgVNt5vmlDg",
    "title": "Semi hits power lines, shutting down Memorial Road and causing power outages in the area",
    "channel": "KOCO 5 News",
@@ -5522,6 +6029,38 @@
    "comment_share": 0.001,
    "dominant": false,
    "unverified": false
+  },
+  {
+   "id": "Qq0d7esRGks",
+   "title": "Reed Timmer Crashing his dominator 2 On power line El Reno Roblox ver #reedtimmer#Dominator #Twisted",
+   "channel": "Reed  bubblegum ",
+   "published": "2026-08-25",
+   "url": "https://www.youtube.com/watch?v=Qq0d7esRGks",
+   "topics": [
+    "transmission"
+   ],
+   "counties": [],
+   "states": [],
+   "towns": [
+    "El Reno"
+   ],
+   "local_because": [
+    "town named"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "El Reno"
+   ],
+   "score": 5,
+   "first_seen": "2026-11-25",
+   "comments": 0,
+   "matched_on": {
+    "phrase": "power line",
+    "in": "title"
+   },
+   "comments_held": 0,
+   "comment_share": 0.0,
+   "dominant": false
   },
   {
    "id": "8ZD1Ki6Rap4",
@@ -5640,6 +6179,7 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "El Reno",
     "Enid"
    ],
    "score": 5,
@@ -5651,7 +6191,8 @@
    },
    "comments_held": 10,
    "comment_share": 0.003,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "dv37mzmWnZU",
@@ -5683,7 +6224,8 @@
    },
    "comments_held": 3,
    "comment_share": 0.001,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "UBQwIYwtkzo",
@@ -5717,7 +6259,7 @@
     "in": "title"
    },
    "comments_held": 29,
-   "comment_share": 0.008,
+   "comment_share": 0.009,
    "dominant": false,
    "unverified": false
   },
@@ -5743,15 +6285,20 @@
    ],
    "elsewhere": true,
    "found_by": [
-    "Del City"
+    "Del City",
+    "national"
    ],
    "score": 5,
    "first_seen": "2026-09-16",
-   "comments": 623,
+   "comments": 622,
    "unverified": false,
-   "comments_held": 638,
-   "comment_share": 0.182,
-   "dominant": true
+   "comments_held": 637,
+   "comment_share": 0.206,
+   "dominant": true,
+   "matched_on": {
+    "phrase": "solar farm",
+    "in": "title"
+   }
   },
   {
    "id": "SP6bsyrG7s8",
@@ -5978,6 +6525,36 @@
    "dominant": false
   },
   {
+   "id": "fW3IHKRiql0",
+   "title": "Flood victims&#39; lawsuit against State hits court",
+   "channel": "WNEM TV5",
+   "published": "2026-01-13",
+   "url": "https://www.youtube.com/watch?v=fW3IHKRiql0",
+   "topics": [
+    "hydropower"
+   ],
+   "counties": [],
+   "states": [],
+   "towns": [],
+   "local_because": [
+    "broadcast call letters"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "national"
+   ],
+   "score": 5,
+   "first_seen": "2026-11-25",
+   "comments": 2,
+   "matched_on": {
+    "phrase": "dam",
+    "in": "description"
+   },
+   "comments_held": 2,
+   "comment_share": 0.001,
+   "dominant": false
+  },
+  {
    "id": "P5epXmRfqnE",
    "title": "Flood victims get day in court as Edenville, Sanford dam trial starts in Grand Rapids",
    "channel": "Click On Detroit | Local 4 | WDIV",
@@ -6002,7 +6579,11 @@
    "unverified": false,
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "matched_on": {
+    "phrase": "dam",
+    "in": "title"
+   }
   },
   {
    "id": "pz2uUMpgJ2o",
@@ -6026,6 +6607,7 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Bryan County",
     "Choctaw",
     "Oklahoma City"
    ],
@@ -6035,7 +6617,11 @@
    "unverified": false,
    "comments_held": 2,
    "comment_share": 0.001,
-   "dominant": false
+   "dominant": false,
+   "matched_on": {
+    "phrase": "solar farm",
+    "in": "title"
+   }
   },
   {
    "id": "34qfiPwQ0qE",
@@ -6102,7 +6688,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "GfTlJveyGak",
@@ -6156,7 +6743,7 @@
    ],
    "score": 5,
    "first_seen": "2026-09-14",
-   "comments": 1,
+   "comments": 0,
    "unverified": false,
    "matched_on": {
     "phrase": "solar canal",
@@ -6194,7 +6781,7 @@
     "in": "title"
    },
    "comments_held": 19,
-   "comment_share": 0.005,
+   "comment_share": 0.006,
    "dominant": false
   },
   {
@@ -6215,13 +6802,16 @@
    "elsewhere": false,
    "found_by": [
     "Bethany",
+    "Choctaw",
     "Del City",
+    "Guthrie",
     "Kingfisher County",
     "Lincoln County",
     "Logan County",
     "McClain County",
     "Moore",
     "Mustang",
+    "Newcastle",
     "Norman",
     "Payne County",
     "Pottawatomie County",
@@ -6239,6 +6829,73 @@
    "comment_share": 0.0,
    "dominant": false,
    "unverified": false
+  },
+  {
+   "id": "6eftWN1tWbc",
+   "title": "Downed powerlines knock out electricity for thousands across OKC",
+   "channel": "KOCO 5 News",
+   "published": "2025-08-20",
+   "url": "https://www.youtube.com/watch?v=6eftWN1tWbc",
+   "topics": [
+    "transmission"
+   ],
+   "counties": [],
+   "states": [],
+   "towns": [],
+   "local_because": [
+    "broadcast call letters"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "Guthrie"
+   ],
+   "score": 5,
+   "first_seen": "2026-11-25",
+   "comments": 0,
+   "matched_on": {
+    "phrase": "powerline",
+    "in": "title"
+   },
+   "comments_off": true,
+   "comments_held": 0,
+   "comment_share": 0.0,
+   "dominant": false
+  },
+  {
+   "id": "A3Uj-J3WZzk",
+   "title": "USA77 Power lines in Florida 2. (332)",
+   "channel": "Ivolines power lines",
+   "published": "2025-07-12",
+   "url": "https://www.youtube.com/watch?v=A3Uj-J3WZzk",
+   "topics": [
+    "transmission"
+   ],
+   "counties": [],
+   "states": [
+    "Florida",
+    "Georgia"
+   ],
+   "towns": [
+    "Miami"
+   ],
+   "local_because": [
+    "town named",
+    "state named"
+   ],
+   "elsewhere": true,
+   "found_by": [
+    "Miami"
+   ],
+   "score": 5,
+   "first_seen": "2026-11-25",
+   "comments": 39,
+   "matched_on": {
+    "phrase": "power line",
+    "in": "title"
+   },
+   "comments_held": 39,
+   "comment_share": 0.013,
+   "dominant": false
   },
   {
    "id": "6PhX3ecC58w",
@@ -6273,7 +6930,8 @@
    },
    "comments_held": 2,
    "comment_share": 0.001,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "qikVGS3T3HI",
@@ -6343,7 +7001,8 @@
    "comments_off": true,
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "HUjOh1EZZw8",
@@ -6563,7 +7222,8 @@
    },
    "comments_held": 1,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "LUofO4rt8BY",
@@ -6658,7 +7318,8 @@
    "comments_off": true,
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "qZvHsXXZMMM",
@@ -6691,7 +7352,8 @@
    "comments_off": true,
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "FJ8QhcldrzA",
@@ -6841,7 +7503,8 @@
    ],
    "elsewhere": false,
    "found_by": [
-    "Edmond"
+    "Edmond",
+    "Guthrie"
    ],
    "score": 5,
    "first_seen": "2026-11-18",
@@ -6852,7 +7515,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "IFx9KaqppCw",
@@ -7001,6 +7665,10 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Catoosa",
+    "Collinsville",
+    "Coweta",
+    "Glenpool",
     "Mayes County",
     "Muskogee County",
     "Okmulgee County",
@@ -7008,6 +7676,7 @@
     "Owasso",
     "Rogers County",
     "Sapulpa",
+    "Skiatook",
     "Wagoner County"
    ],
    "score": 5,
@@ -7107,7 +7776,72 @@
    "comments": 8,
    "unverified": false,
    "comments_held": 8,
-   "comment_share": 0.002,
+   "comment_share": 0.003,
+   "dominant": false
+  },
+  {
+   "id": "dbm8H2_JP3g",
+   "title": "Why Does Oklahoma Have So Many Earthquakes?",
+   "channel": "Live Earth Watch",
+   "published": "2026-11-25",
+   "url": "https://www.youtube.com/watch?v=dbm8H2_JP3g",
+   "topics": [
+    "disposal_seismicity"
+   ],
+   "counties": [],
+   "states": [
+    "Oklahoma"
+   ],
+   "towns": [],
+   "local_because": [
+    "state named"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "Pawnee",
+    "national"
+   ],
+   "score": 4,
+   "first_seen": "2026-11-25",
+   "comments": 0,
+   "matched_on": {
+    "phrase": "earthquake",
+    "in": "title"
+   },
+   "comments_held": 0,
+   "comment_share": 0.0,
+   "dominant": false
+  },
+  {
+   "id": "pP8EfdF0m_g",
+   "title": "Oklahoma Went From Two Earthquakes a Year to Nine Hundred, and It Wasn&#39;t the Fracking",
+   "channel": "Buried Atlas",
+   "published": "2026-11-15",
+   "url": "https://www.youtube.com/watch?v=pP8EfdF0m_g",
+   "topics": [
+    "disposal_seismicity"
+   ],
+   "counties": [],
+   "states": [
+    "Oklahoma"
+   ],
+   "towns": [],
+   "local_because": [
+    "state named"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "Cushing"
+   ],
+   "score": 4,
+   "first_seen": "2026-11-25",
+   "comments": 0,
+   "matched_on": {
+    "phrase": "earthquake",
+    "in": "title"
+   },
+   "comments_held": 0,
+   "comment_share": 0.0,
    "dominant": false
   },
   {
@@ -7150,7 +7884,7 @@
     "in": "title"
    },
    "comments_held": 19,
-   "comment_share": 0.005,
+   "comment_share": 0.006,
    "dominant": false,
    "unverified": false
   },
@@ -7185,7 +7919,40 @@
    "comments_held": 0,
    "comment_share": 0.0,
    "dominant": false,
-   "unverified": false
+   "unverified": false,
+   "comments_off": true
+  },
+  {
+   "id": "KdUpQgc4fwc",
+   "title": "Oklahoma Had 40 Earthquakes in 39 Years. Then 887 in One Year.",
+   "channel": "Overplotted",
+   "published": "2026-11-10",
+   "url": "https://www.youtube.com/watch?v=KdUpQgc4fwc",
+   "topics": [
+    "disposal_seismicity"
+   ],
+   "counties": [],
+   "states": [
+    "Oklahoma"
+   ],
+   "towns": [],
+   "local_because": [
+    "state named"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "Pawnee"
+   ],
+   "score": 4,
+   "first_seen": "2026-11-25",
+   "comments": 0,
+   "matched_on": {
+    "phrase": "earthquake",
+    "in": "title"
+   },
+   "comments_held": 0,
+   "comment_share": 0.0,
+   "dominant": false
   },
   {
    "id": "0xPvBUnGkdc",
@@ -7206,6 +7973,7 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Pawnee",
     "national"
    ],
    "score": 4,
@@ -7239,6 +8007,7 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Pawnee",
     "national"
    ],
    "score": 4,
@@ -7272,6 +8041,7 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Pawnee",
     "national"
    ],
    "score": 4,
@@ -7306,6 +8076,8 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Cushing",
+    "Pawnee",
     "national"
    ],
    "score": 4,
@@ -7339,6 +8111,8 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Cushing",
+    "Pawnee",
     "national"
    ],
    "score": 4,
@@ -7372,6 +8146,7 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Pawnee",
     "national"
    ],
    "score": 4,
@@ -7416,7 +8191,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "PUsVwZxPT50",
@@ -7444,8 +8220,8 @@
    "first_seen": "2026-10-21",
    "comments": 221,
    "unverified": false,
-   "comments_held": 223,
-   "comment_share": 0.064,
+   "comments_held": 221,
+   "comment_share": 0.072,
    "dominant": true
   },
   {
@@ -7467,6 +8243,8 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Enid",
+    "Pawnee",
     "national"
    ],
    "score": 4,
@@ -7577,7 +8355,8 @@
    },
    "comments_held": 2,
    "comment_share": 0.001,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "CCFVjb3KJbQ",
@@ -7609,7 +8388,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "tFahy8bZVUg",
@@ -7663,6 +8443,7 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Pawnee",
     "national"
    ],
    "score": 4,
@@ -7711,6 +8492,38 @@
    "dominant": false
   },
   {
+   "id": "lS6JQNG7lUs",
+   "title": "This State Made Its Own Earthquakes 🌎",
+   "channel": "Unmapped",
+   "published": "2026-09-26",
+   "url": "https://www.youtube.com/watch?v=lS6JQNG7lUs",
+   "topics": [
+    "disposal_seismicity"
+   ],
+   "counties": [],
+   "states": [
+    "Oklahoma"
+   ],
+   "towns": [],
+   "local_because": [
+    "state named"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "Pawnee"
+   ],
+   "score": 4,
+   "first_seen": "2026-11-25",
+   "comments": 0,
+   "matched_on": {
+    "phrase": "earthquake",
+    "in": "title"
+   },
+   "comments_held": 0,
+   "comment_share": 0.0,
+   "dominant": false
+  },
+  {
    "id": "C1zs3046Do8",
    "title": "Power lines in Oklahoma 1",
    "channel": "Powerlinesinusa",
@@ -7740,7 +8553,8 @@
    },
    "comments_held": 1,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "9VlWX7dcrOU",
@@ -7769,7 +8583,11 @@
    "unverified": false,
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "matched_on": {
+    "phrase": "geothermal",
+    "in": "title"
+   }
   },
   {
    "id": "aOC3jH1wzEQ",
@@ -7796,6 +8614,43 @@
    "first_seen": "2026-10-28",
    "comments": 0,
    "unverified": false,
+   "comments_held": 0,
+   "comment_share": 0.0,
+   "dominant": false,
+   "matched_on": {
+    "phrase": "geothermal",
+    "in": "title"
+   }
+  },
+  {
+   "id": "oc8KtzHpzns",
+   "title": "The 900-Earthquake Crisis Nobody Could Explain (Oklahoma)",
+   "channel": "The Crust",
+   "published": "2026-08-28",
+   "url": "https://www.youtube.com/watch?v=oc8KtzHpzns",
+   "topics": [
+    "disposal_seismicity"
+   ],
+   "counties": [],
+   "states": [
+    "Oklahoma"
+   ],
+   "towns": [],
+   "local_because": [
+    "state named"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "Cushing",
+    "Pawnee"
+   ],
+   "score": 4,
+   "first_seen": "2026-11-25",
+   "comments": 0,
+   "matched_on": {
+    "phrase": "earthquake",
+    "in": "title"
+   },
    "comments_held": 0,
    "comment_share": 0.0,
    "dominant": false
@@ -7834,7 +8689,7 @@
     "in": "title"
    },
    "comments_held": 5,
-   "comment_share": 0.001,
+   "comment_share": 0.002,
    "dominant": false
   },
   {
@@ -8058,6 +8913,7 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Cushing",
     "national"
    ],
    "score": 4,
@@ -8066,7 +8922,11 @@
    "unverified": false,
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "matched_on": {
+    "phrase": "earthquake",
+    "in": "title"
+   }
   },
   {
    "id": "aOGLnwkakSg",
@@ -8163,8 +9023,8 @@
     "phrase": "nuclear",
     "in": "title"
    },
-   "comments_held": 11,
-   "comment_share": 0.003,
+   "comments_held": 0,
+   "comment_share": 0.0,
    "dominant": false
   },
   {
@@ -8196,8 +9056,8 @@
     "phrase": "nuclear",
     "in": "title"
    },
-   "comments_held": 4,
-   "comment_share": 0.001,
+   "comments_held": 0,
+   "comment_share": 0.0,
    "dominant": false
   },
   {
@@ -8229,7 +9089,7 @@
     "phrase": "nuclear",
     "in": "title"
    },
-   "comments_held": 1,
+   "comments_held": 0,
    "comment_share": 0.0,
    "dominant": false
   },
@@ -8262,8 +9122,8 @@
     "phrase": "nuclear",
     "in": "title"
    },
-   "comments_held": 8,
-   "comment_share": 0.002,
+   "comments_held": 0,
+   "comment_share": 0.0,
    "dominant": false
   },
   {
@@ -8285,6 +9145,7 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Pawnee",
     "national"
    ],
    "score": 4,
@@ -8426,7 +9287,7 @@
     "phrase": "dam",
     "in": "title"
    },
-   "comments_held": 1,
+   "comments_held": 0,
    "comment_share": 0.0,
    "dominant": false,
    "unverified": false
@@ -8462,9 +9323,9 @@
     "phrase": "dam",
     "in": "title"
    },
-   "comments_held": 459,
-   "comment_share": 0.131,
-   "dominant": true,
+   "comments_held": 0,
+   "comment_share": 0.0,
+   "dominant": false,
    "unverified": false
   },
   {
@@ -8526,8 +9387,8 @@
    "first_seen": "2026-10-07",
    "comments": 15,
    "unverified": false,
-   "comments_held": 15,
-   "comment_share": 0.004,
+   "comments_held": 0,
+   "comment_share": 0.0,
    "dominant": false
   },
   {
@@ -8592,8 +9453,8 @@
     "phrase": "dam",
     "in": "title"
    },
-   "comments_held": 3,
-   "comment_share": 0.001,
+   "comments_held": 0,
+   "comment_share": 0.0,
    "dominant": false,
    "unverified": false
   },
@@ -8693,7 +9554,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "ptGmTPP4N14",
@@ -8725,7 +9587,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "bE6i9Rbu97g",
@@ -8793,7 +9656,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "vr9pRee3ZSg",
@@ -8826,7 +9690,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "2z2_9XIQasE",
@@ -8860,7 +9725,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "_wXRMoMfhUY",
@@ -8892,7 +9758,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "zmr1rZeLiAE",
@@ -8979,6 +9846,7 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Ada",
     "Stillwater"
    ],
    "score": 4,
@@ -8990,7 +9858,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "vWKlp7XYUsw",
@@ -9119,7 +9988,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "fZDH9sXmEWg",
@@ -9151,7 +10021,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "9yK8Tk4Sbac",
@@ -9180,7 +10051,11 @@
    "unverified": false,
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "matched_on": {
+    "phrase": "geothermal",
+    "in": "title"
+   }
   },
   {
    "id": "bvXto4N2TA4",
@@ -9445,7 +10320,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "2q2idmt6b_M",
@@ -9533,7 +10409,8 @@
    ],
    "elsewhere": false,
    "found_by": [
-    "Ardmore"
+    "Ardmore",
+    "Carter County"
    ],
    "score": 4,
    "first_seen": "2026-09-14",
@@ -9542,7 +10419,11 @@
    "unverified": false,
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "matched_on": {
+    "phrase": "wind farm",
+    "in": "title"
+   }
   },
   {
    "id": "T54w9awbtsU",
@@ -9769,7 +10650,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "WOVKxnd-auE",
@@ -10023,7 +10905,11 @@
    "unverified": false,
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "matched_on": {
+    "phrase": "geothermal",
+    "in": "title"
+   }
   },
   {
    "id": "wUma2n91xOs",
@@ -10084,6 +10970,38 @@
    "dominant": false
   },
   {
+   "id": "PWmDKHSKEhw",
+   "title": "11/23/2026 -- NEW MADRID SEISMIC ZONE Earthquake Swarm + rare Earthquake in Mississippi as expected!",
+   "channel": "dutchsinse",
+   "published": "2026-11-24",
+   "url": "https://www.youtube.com/watch?v=PWmDKHSKEhw",
+   "topics": [
+    "disposal_seismicity"
+   ],
+   "counties": [],
+   "states": [
+    "Mississippi"
+   ],
+   "towns": [],
+   "local_because": [
+    "state named"
+   ],
+   "elsewhere": true,
+   "found_by": [
+    "national"
+   ],
+   "score": 3,
+   "first_seen": "2026-11-25",
+   "comments": 0,
+   "matched_on": {
+    "phrase": "earthquake",
+    "in": "title"
+   },
+   "comments_held": 0,
+   "comment_share": 0.0,
+   "dominant": false
+  },
+  {
    "id": "HE__ra-fU_Q",
    "title": "Central Oklahoma Is Hiding Something More Dangerous Than You Think",
    "channel": "Remote Atlas",
@@ -10102,6 +11020,9 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Cushing",
+    "Pawnee",
+    "Stillwater",
     "national"
    ],
    "score": 3,
@@ -10115,6 +11036,38 @@
    "comment_share": 0.0,
    "dominant": false,
    "unverified": false
+  },
+  {
+   "id": "KAOBjNmoz4I",
+   "title": "TORNADO HITS POWER LINES! 😱🌪️⚡",
+   "channel": "Ricky Forbes",
+   "published": "2026-10-31",
+   "url": "https://www.youtube.com/watch?v=KAOBjNmoz4I",
+   "topics": [
+    "transmission"
+   ],
+   "counties": [],
+   "states": [
+    "South Dakota"
+   ],
+   "towns": [],
+   "local_because": [
+    "state named"
+   ],
+   "elsewhere": true,
+   "found_by": [
+    "Weatherford"
+   ],
+   "score": 3,
+   "first_seen": "2026-11-25",
+   "comments": 0,
+   "matched_on": {
+    "phrase": "power line",
+    "in": "title"
+   },
+   "comments_held": 0,
+   "comment_share": 0.0,
+   "dominant": false
   },
   {
    "id": "-fECKhQWmK0",
@@ -10135,6 +11088,7 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Pawnee",
     "national"
    ],
    "score": 3,
@@ -10148,6 +11102,38 @@
    "comment_share": 0.0,
    "dominant": false,
    "unverified": false
+  },
+  {
+   "id": "J4yYXJ8FlZg",
+   "title": "Oklahoma went from 2 quakes a year to nearly 900",
+   "channel": "Under the Map",
+   "published": "2026-10-27",
+   "url": "https://www.youtube.com/watch?v=J4yYXJ8FlZg",
+   "topics": [
+    "disposal_seismicity"
+   ],
+   "counties": [],
+   "states": [
+    "Oklahoma"
+   ],
+   "towns": [],
+   "local_because": [
+    "state named"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "Pawnee"
+   ],
+   "score": 3,
+   "first_seen": "2026-11-25",
+   "comments": 0,
+   "matched_on": {
+    "phrase": "earthquake",
+    "in": "description"
+   },
+   "comments_held": 0,
+   "comment_share": 0.0,
+   "dominant": false
   },
   {
    "id": "8hkePrUvjRc",
@@ -10168,6 +11154,8 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Cushing",
+    "Pawnee",
     "national"
    ],
    "score": 3,
@@ -10201,6 +11189,10 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Alfalfa County",
+    "Cushing",
+    "Pawnee",
+    "Pawnee County",
     "national"
    ],
    "score": 3,
@@ -10411,7 +11403,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "jW-ci0T_nhc",
@@ -10461,6 +11454,8 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Pawnee",
+    "Pawnee County",
     "national"
    ],
    "score": 3,
@@ -10470,6 +11465,38 @@
    "matched_on": {
     "phrase": "earthquake",
     "in": "description"
+   },
+   "comments_held": 0,
+   "comment_share": 0.0,
+   "dominant": false
+  },
+  {
+   "id": "-YlZwnhdm-s",
+   "title": "See It: Powerful Derecho Slams Ohio, Downing Trees And Power Lines",
+   "channel": "FOX Weather",
+   "published": "2026-08-12",
+   "url": "https://www.youtube.com/watch?v=-YlZwnhdm-s",
+   "topics": [
+    "transmission"
+   ],
+   "counties": [],
+   "states": [
+    "Ohio"
+   ],
+   "towns": [],
+   "local_because": [
+    "state named"
+   ],
+   "elsewhere": true,
+   "found_by": [
+    "El Reno"
+   ],
+   "score": 3,
+   "first_seen": "2026-11-25",
+   "comments": 0,
+   "matched_on": {
+    "phrase": "power line",
+    "in": "title"
    },
    "comments_held": 0,
    "comment_share": 0.0,
@@ -11080,6 +12107,38 @@
    "first_seen": "2026-10-07",
    "comments": 0,
    "unverified": true,
+   "comments_held": 0,
+   "comment_share": 0.0,
+   "dominant": false
+  },
+  {
+   "id": "6LA7LneW4vQ",
+   "title": "California Solar Canals Cut Evaporation: Power and Water Secured",
+   "channel": "mynews.studio",
+   "published": "2025-10-25",
+   "url": "https://www.youtube.com/watch?v=6LA7LneW4vQ",
+   "topics": [
+    "solar_on_water"
+   ],
+   "counties": [],
+   "states": [
+    "California"
+   ],
+   "towns": [],
+   "local_because": [
+    "state named"
+   ],
+   "elsewhere": true,
+   "found_by": [
+    "national"
+   ],
+   "score": 3,
+   "first_seen": "2026-11-25",
+   "comments": 0,
+   "matched_on": {
+    "phrase": "solar canal",
+    "in": "title"
+   },
    "comments_held": 0,
    "comment_share": 0.0,
    "dominant": false
@@ -11717,6 +12776,38 @@
    "dominant": false
   },
   {
+   "id": "kTyHRQ95Erg",
+   "title": "The Story Of POWER LINE 10 - A 4 Year Chase With An Iowa Giant",
+   "channel": "Chris Bee",
+   "published": "2024-12-11",
+   "url": "https://www.youtube.com/watch?v=kTyHRQ95Erg",
+   "topics": [
+    "transmission"
+   ],
+   "counties": [],
+   "states": [
+    "Iowa"
+   ],
+   "towns": [],
+   "local_because": [
+    "state named"
+   ],
+   "elsewhere": true,
+   "found_by": [
+    "Elk City"
+   ],
+   "score": 3,
+   "first_seen": "2026-11-25",
+   "comments": 0,
+   "matched_on": {
+    "phrase": "power line",
+    "in": "title"
+   },
+   "comments_held": 0,
+   "comment_share": 0.0,
+   "dominant": false
+  },
+  {
    "id": "7MmaTXifpU4",
    "title": "Transmission line installation #shorts",
    "channel": "Power Process",
@@ -11879,7 +12970,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "Yli3dK7LW-c",
@@ -11912,7 +13004,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "V5MmbFpYH2Q",
@@ -12127,7 +13220,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "4LX_ew1cInk",
@@ -12161,6 +13255,38 @@
     "phrase": "nuclear",
     "in": "title"
    }
+  },
+  {
+   "id": "ldDR7-MJCM4",
+   "title": "Funnel cloud whirls across street after hitting power line in Florida, US",
+   "channel": "TRT World",
+   "published": "2024-01-08",
+   "url": "https://www.youtube.com/watch?v=ldDR7-MJCM4",
+   "topics": [
+    "transmission"
+   ],
+   "counties": [],
+   "states": [
+    "Florida"
+   ],
+   "towns": [],
+   "local_because": [
+    "state named"
+   ],
+   "elsewhere": true,
+   "found_by": [
+    "El Reno"
+   ],
+   "score": 3,
+   "first_seen": "2026-11-25",
+   "comments": 0,
+   "matched_on": {
+    "phrase": "power line",
+    "in": "title"
+   },
+   "comments_held": 0,
+   "comment_share": 0.0,
+   "dominant": false
   },
   {
    "id": "gyQ-U8xogGU",
@@ -12316,6 +13442,38 @@
    "dominant": false
   },
   {
+   "id": "JDAsI02E14A",
+   "title": "10 Places in America You Should NEVER Visit — And 3 That Are Actually Safe | The Sealed Atlas | EP-1",
+   "channel": "The Sealed Atlas",
+   "published": "2026-08-25",
+   "url": "https://www.youtube.com/watch?v=JDAsI02E14A",
+   "topics": [
+    "disposal_seismicity"
+   ],
+   "counties": [],
+   "states": [
+    "Nevada"
+   ],
+   "towns": [],
+   "local_because": [
+    "state named"
+   ],
+   "elsewhere": true,
+   "found_by": [
+    "Creek County"
+   ],
+   "score": 2,
+   "first_seen": "2026-11-25",
+   "comments": 0,
+   "matched_on": {
+    "phrase": "earthquake",
+    "in": "description"
+   },
+   "comments_held": 0,
+   "comment_share": 0.0,
+   "dominant": false
+  },
+  {
    "id": "cMIExsfd7m4",
    "title": "Hawaii Farm Grows Food Under Solar Panels (And It Actually Works)",
    "channel": "Here in Hawaii",
@@ -12345,7 +13503,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "nnreThZvoh0",
