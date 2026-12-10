@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T15:54:13+00:00",
+ "updated": "2026-12-10T04:12:08+00:00",
  "tracked": 250,
  "videos": [
   {
@@ -106,6 +106,7 @@
     "McIntosh County",
     "Muskogee",
     "Muskogee County",
+    "Oklahoma City",
     "Oklahoma County",
     "Okmulgee County",
     "Osage County",
@@ -473,7 +474,8 @@
    },
    "comments_held": 5,
    "comment_share": 0.002,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "TpZQC1x1Hl4",
@@ -688,7 +690,11 @@
    "unverified": false,
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "matched_on": {
+    "phrase": "solar farm",
+    "in": "title"
+   }
   },
   {
    "id": "uSttVII3saw",
@@ -923,7 +929,7 @@
     "in": "title"
    },
    "comments_held": 10,
-   "comment_share": 0.003,
+   "comment_share": 0.004,
    "dominant": false,
    "unverified": false
   },
@@ -991,10 +997,15 @@
    "elsewhere": false,
    "found_by": [
     "McIntosh County",
+    "Muskogee",
     "Muskogee County",
+    "Oklahoma City",
     "Okmulgee County",
     "Pryor",
-    "Tulsa"
+    "Tulsa",
+    "Tulsa County",
+    "Wagoner County",
+    "Woods County"
    ],
    "score": 8,
    "first_seen": "2026-09-14",
@@ -1036,7 +1047,11 @@
    "unverified": false,
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "matched_on": {
+    "phrase": "solar farm",
+    "in": "title"
+   }
   },
   {
    "id": "-ynppluH-Eo",
@@ -1202,7 +1217,7 @@
     "in": "title"
    },
    "comments_held": 10,
-   "comment_share": 0.003,
+   "comment_share": 0.004,
    "dominant": false
   },
   {
@@ -1285,7 +1300,7 @@
     "in": "title"
    },
    "comments_held": 13,
-   "comment_share": 0.004,
+   "comment_share": 0.005,
    "dominant": false,
    "unverified": false
   },
@@ -1417,6 +1432,7 @@
     "Edmond",
     "Lincoln County",
     "Moore",
+    "Norman",
     "Stillwater",
     "Yukon"
    ],
@@ -1505,7 +1521,7 @@
     "in": "title"
    },
    "comments_held": 19,
-   "comment_share": 0.006,
+   "comment_share": 0.007,
    "dominant": false
   },
   {
@@ -1570,7 +1586,9 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Del City",
     "Delaware County",
+    "Oklahoma City",
     "Ottawa County"
    ],
    "score": 7,
@@ -1581,8 +1599,9 @@
     "in": "title"
    },
    "comments_held": 13,
-   "comment_share": 0.004,
-   "dominant": false
+   "comment_share": 0.005,
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "KdjUqaH5QZg",
@@ -1610,8 +1629,12 @@
    "comments": 26,
    "unverified": false,
    "comments_held": 28,
-   "comment_share": 0.009,
-   "dominant": false
+   "comment_share": 0.01,
+   "dominant": false,
+   "matched_on": {
+    "phrase": "solar farm",
+    "in": "title"
+   }
   },
   {
    "id": "CtheczP5tYc",
@@ -1957,7 +1980,8 @@
    },
    "comments_held": 2,
    "comment_share": 0.001,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "LcFGiarfdCI",
@@ -2538,7 +2562,11 @@
    "unverified": false,
    "comments_held": 2,
    "comment_share": 0.001,
-   "dominant": false
+   "dominant": false,
+   "matched_on": {
+    "phrase": "solar plant",
+    "in": "title"
+   }
   },
   {
    "id": "YlbPX8rf5oM",
@@ -3056,6 +3084,7 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "El Reno",
     "national"
    ],
    "score": 7,
@@ -3136,6 +3165,110 @@
    "dominant": false
   },
   {
+   "id": "2KbyAs7hlYM",
+   "title": "Federal nuclear waste law stands between Oklahoma and proposed campus",
+   "channel": "KOCO 5 News",
+   "published": "2026-12-09",
+   "url": "https://www.youtube.com/watch?v=2KbyAs7hlYM",
+   "topics": [
+    "nuclear"
+   ],
+   "counties": [],
+   "states": [
+    "Oklahoma"
+   ],
+   "towns": [],
+   "local_because": [
+    "state named",
+    "broadcast call letters"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "national"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-10",
+   "comments": 3,
+   "matched_on": {
+    "phrase": "nuclear",
+    "in": "title"
+   },
+   "comments_held": 3,
+   "comment_share": 0.001,
+   "dominant": false
+  },
+  {
+   "id": "AVQR_XIacsc",
+   "title": "Oklahoma makes its case for nuclear campus with Broken Arrow oilfield test",
+   "channel": "FOX23 News Tulsa",
+   "published": "2026-12-04",
+   "url": "https://www.youtube.com/watch?v=AVQR_XIacsc",
+   "topics": [
+    "nuclear"
+   ],
+   "counties": [],
+   "states": [
+    "Oklahoma"
+   ],
+   "towns": [
+    "Tulsa",
+    "Broken Arrow"
+   ],
+   "local_because": [
+    "town named",
+    "state named"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "national"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-10",
+   "comments": 3,
+   "matched_on": {
+    "phrase": "nuclear",
+    "in": "title"
+   },
+   "comments_held": 3,
+   "comment_share": 0.001,
+   "dominant": false
+  },
+  {
+   "id": "cxevpA5YxM0",
+   "title": "Oklahoma’s Billion-Dollar Nuclear Proposal: Who Really Benefits? #Oklahoma #NuclearEnergy #Shorts",
+   "channel": "Miami News-Digest",
+   "published": "2026-12-03",
+   "url": "https://www.youtube.com/watch?v=cxevpA5YxM0",
+   "topics": [
+    "nuclear"
+   ],
+   "counties": [],
+   "states": [
+    "Oklahoma"
+   ],
+   "towns": [
+    "Miami"
+   ],
+   "local_because": [
+    "town named",
+    "state named"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "national"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-10",
+   "comments": 0,
+   "matched_on": {
+    "phrase": "nuclear",
+    "in": "title"
+   },
+   "comments_held": 0,
+   "comment_share": 0.0,
+   "dominant": false
+  },
+  {
    "id": "iY03VgHbeu0",
    "title": "Oklahoma Selected for Proposed Nuclear Energy Site",
    "channel": "KFOR Oklahoma's News 4",
@@ -3161,14 +3294,15 @@
    ],
    "score": 6,
    "first_seen": "2026-12-03",
-   "comments": 3,
+   "comments": 4,
    "matched_on": {
     "phrase": "nuclear",
     "in": "title"
    },
-   "comments_held": 3,
+   "comments_held": 4,
    "comment_share": 0.001,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "LbLvNwCP-Vk",
@@ -3194,14 +3328,15 @@
    ],
    "score": 6,
    "first_seen": "2026-12-03",
-   "comments": 27,
+   "comments": 35,
    "matched_on": {
     "phrase": "nuclear",
     "in": "title"
    },
-   "comments_held": 27,
-   "comment_share": 0.009,
-   "dominant": false
+   "comments_held": 35,
+   "comment_share": 0.012,
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "WjcL6Mjuikc",
@@ -3233,8 +3368,9 @@
     "in": "title"
    },
    "comments_held": 13,
-   "comment_share": 0.004,
-   "dominant": false
+   "comment_share": 0.005,
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "YNfYzMOmYZU",
@@ -3267,7 +3403,8 @@
    },
    "comments_held": 14,
    "comment_share": 0.005,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "T7bTS2T8KMQ",
@@ -3377,6 +3514,43 @@
    "unverified": false
   },
   {
+   "id": "lL7n9WUo1Bc",
+   "title": "Guthrie Rancher Discovers MASSIVE Solar Farm Next to His Land",
+   "channel": "Texas News Rocks",
+   "published": "2026-10-25",
+   "url": "https://www.youtube.com/watch?v=lL7n9WUo1Bc",
+   "topics": [
+    "solar_siting"
+   ],
+   "counties": [],
+   "states": [
+    "Oklahoma",
+    "Texas"
+   ],
+   "towns": [
+    "Guthrie"
+   ],
+   "local_because": [
+    "town named",
+    "state named"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "Edmond",
+    "Oklahoma City"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-10",
+   "comments": 0,
+   "matched_on": {
+    "phrase": "solar farm",
+    "in": "title"
+   },
+   "comments_held": 0,
+   "comment_share": 0.0,
+   "dominant": false
+  },
+  {
    "id": "lFiocnhKshQ",
    "title": "Directional Boring in Guthrie OK: 385 ft Through Sandstone, 4 Inch HDPE Under Two Creeks and a Dam",
    "channel": "Trinity Boring Solutions",
@@ -3425,6 +3599,39 @@
    "unverified": false
   },
   {
+   "id": "HFbr_DP99MA",
+   "title": "800-Acre Solar Farm Approved: Neighbors Push Back",
+   "channel": "7News | WWNY | Watertown",
+   "published": "2026-10-14",
+   "url": "https://www.youtube.com/watch?v=HFbr_DP99MA",
+   "topics": [
+    "solar_siting"
+   ],
+   "counties": [],
+   "states": [
+    "New York"
+   ],
+   "towns": [],
+   "local_because": [
+    "state named",
+    "broadcast call letters"
+   ],
+   "elsewhere": true,
+   "found_by": [
+    "Del City"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-10",
+   "comments": 0,
+   "matched_on": {
+    "phrase": "solar farm",
+    "in": "title"
+   },
+   "comments_held": 0,
+   "comment_share": 0.0,
+   "dominant": false
+  },
+  {
    "id": "9x4UgI0Deew",
    "title": "Power grid study leads to OG&amp;E rate hike proposal, nuclear power option",
    "channel": "KFOR Oklahoma's News 4",
@@ -3455,7 +3662,7 @@
     "in": "title"
    },
    "comments_held": 31,
-   "comment_share": 0.01,
+   "comment_share": 0.011,
    "dominant": false
   },
   {
@@ -4408,6 +4615,40 @@
    "dominant": false
   },
   {
+   "id": "mBUFtvcBTEg",
+   "title": "Get the Facts: Solar farms reshape rural Southeast as residents weigh jobs and land use",
+   "channel": "WJCL News",
+   "published": "2026-02-24",
+   "url": "https://www.youtube.com/watch?v=mBUFtvcBTEg",
+   "topics": [
+    "solar_siting"
+   ],
+   "counties": [],
+   "states": [
+    "Georgia"
+   ],
+   "towns": [],
+   "local_because": [
+    "state named",
+    "broadcast call letters"
+   ],
+   "elsewhere": true,
+   "found_by": [
+    "Oklahoma City",
+    "national"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-10",
+   "comments": 0,
+   "matched_on": {
+    "phrase": "solar farm",
+    "in": "title"
+   },
+   "comments_held": 0,
+   "comment_share": 0.0,
+   "dominant": false
+  },
+  {
    "id": "Vh0CvpiFERU",
    "title": "Oklahoma bill advances to regulate future nuclear energy technology",
    "channel": "KOCO 5 News",
@@ -4438,7 +4679,7 @@
     "in": "title"
    },
    "comments_held": 10,
-   "comment_share": 0.003,
+   "comment_share": 0.004,
    "dominant": false
   },
   {
@@ -4901,7 +5142,7 @@
     "in": "title"
    },
    "comments_held": 29,
-   "comment_share": 0.009,
+   "comment_share": 0.01,
    "dominant": false
   },
   {
@@ -5083,7 +5324,11 @@
    "unverified": false,
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "matched_on": {
+    "phrase": "solar farm",
+    "in": "title"
+   }
   },
   {
    "id": "7yAFvoea5AM",
@@ -5258,11 +5503,15 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Edmond",
     "Lincoln County",
+    "Moore",
+    "Norman",
     "Nowata County",
     "Oklahoma County",
     "Osage County",
-    "Stillwater"
+    "Stillwater",
+    "Yukon"
    ],
    "score": 6,
    "first_seen": "2026-09-23",
@@ -5801,7 +6050,11 @@
    "unverified": false,
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "matched_on": {
+    "phrase": "solar farm",
+    "in": "title"
+   }
   },
   {
    "id": "ApuUFopcTNs",
@@ -6009,6 +6262,7 @@
     "Caddo County",
     "Cimarron County",
     "Delaware County",
+    "El Reno",
     "Oklahoma County",
     "Osage County"
    ],
@@ -6017,12 +6271,44 @@
    "comments": 633,
    "unverified": false,
    "comments_held": 645,
-   "comment_share": 0.21,
+   "comment_share": 0.23,
    "dominant": true,
    "matched_on": {
     "phrase": "wind farm",
     "in": "title"
    }
+  },
+  {
+   "id": "9Crr5p05ZVE",
+   "title": "McAlester Bids for DOE Nuclear Innovation Campus #Shorts",
+   "channel": "NukeWorker",
+   "published": "2026-11-26",
+   "url": "https://www.youtube.com/watch?v=9Crr5p05ZVE",
+   "topics": [
+    "nuclear"
+   ],
+   "counties": [],
+   "states": [],
+   "towns": [
+    "McAlester"
+   ],
+   "local_because": [
+    "town named"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "national"
+   ],
+   "score": 5,
+   "first_seen": "2026-12-10",
+   "comments": 0,
+   "matched_on": {
+    "phrase": "nuclear",
+    "in": "title"
+   },
+   "comments_held": 0,
+   "comment_share": 0.0,
+   "dominant": false
   },
   {
    "id": "aw5o-D01d_M",
@@ -6148,14 +6434,14 @@
    ],
    "score": 5,
    "first_seen": "2026-10-28",
-   "comments": 747,
+   "comments": 743,
    "unverified": false,
    "matched_on": {
     "phrase": "irrigation canal",
     "in": "title"
    },
-   "comments_held": 895,
-   "comment_share": 0.291,
+   "comments_held": 845,
+   "comment_share": 0.301,
    "dominant": true
   },
   {
@@ -6185,7 +6471,7 @@
     "in": "title"
    },
    "comments_held": 83,
-   "comment_share": 0.027,
+   "comment_share": 0.03,
    "dominant": false,
    "unverified": false
   },
@@ -6483,7 +6769,7 @@
     "in": "title"
    },
    "comments_held": 10,
-   "comment_share": 0.003,
+   "comment_share": 0.004,
    "dominant": false,
    "unverified": false
   },
@@ -6552,7 +6838,7 @@
     "in": "title"
    },
    "comments_held": 29,
-   "comment_share": 0.009,
+   "comment_share": 0.01,
    "dominant": false,
    "unverified": false
   },
@@ -6585,8 +6871,8 @@
    "first_seen": "2026-09-16",
    "comments": 622,
    "unverified": false,
-   "comments_held": 637,
-   "comment_share": 0.207,
+   "comments_held": 624,
+   "comment_share": 0.222,
    "dominant": true,
    "matched_on": {
     "phrase": "solar farm",
@@ -6678,7 +6964,7 @@
    ],
    "score": 5,
    "first_seen": "2026-09-14",
-   "comments": 2,
+   "comments": 1,
    "unverified": false,
    "matched_on": {
     "phrase": "earthquake",
@@ -6815,7 +7101,11 @@
    "unverified": false,
    "comments_held": 1,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "matched_on": {
+    "phrase": "solar farm",
+    "in": "title"
+   }
   },
   {
    "id": "fW3IHKRiql0",
@@ -7084,7 +7374,7 @@
     "in": "title"
    },
    "comments_held": 19,
-   "comment_share": 0.006,
+   "comment_share": 0.007,
    "dominant": false
   },
   {
@@ -7198,7 +7488,7 @@
     "in": "title"
    },
    "comments_held": 39,
-   "comment_share": 0.013,
+   "comment_share": 0.014,
    "dominant": false,
    "unverified": false
   },
@@ -7462,7 +7752,7 @@
    "comments": 10,
    "unverified": false,
    "comments_held": 10,
-   "comment_share": 0.003,
+   "comment_share": 0.004,
    "dominant": false
   },
   {
@@ -8094,6 +8384,169 @@
    "dominant": false
   },
   {
+   "id": "NvqQn9F8_QE",
+   "title": "Why did Oklahoma have more earthquakes than California?",
+   "channel": "First Record",
+   "published": "2026-12-07",
+   "url": "https://www.youtube.com/watch?v=NvqQn9F8_QE",
+   "topics": [
+    "disposal_seismicity"
+   ],
+   "counties": [],
+   "states": [
+    "California",
+    "Oklahoma"
+   ],
+   "towns": [],
+   "local_because": [
+    "state named"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "national"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-10",
+   "comments": 0,
+   "matched_on": {
+    "phrase": "earthquake",
+    "in": "title"
+   },
+   "comments_held": 0,
+   "comment_share": 0.0,
+   "dominant": false
+  },
+  {
+   "id": "7Yn6WAN9FGw",
+   "title": "Man-Made Earthquakes: 5 Real Cases Where Humans Shook the Earth",
+   "channel": "Brain Feed",
+   "published": "2026-12-07",
+   "url": "https://www.youtube.com/watch?v=7Yn6WAN9FGw",
+   "topics": [
+    "disposal_seismicity"
+   ],
+   "counties": [],
+   "states": [
+    "California",
+    "Oklahoma"
+   ],
+   "towns": [],
+   "local_because": [
+    "state named"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "national"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-10",
+   "comments": 0,
+   "matched_on": {
+    "phrase": "earthquake",
+    "in": "title"
+   },
+   "comments_held": 0,
+   "comment_share": 0.0,
+   "dominant": false
+  },
+  {
+   "id": "juYUnVfUKV0",
+   "title": "Texas Had 447 EARTHQUAKES This Year (2026 Map)",
+   "channel": "Mapped Today ",
+   "published": "2026-12-07",
+   "url": "https://www.youtube.com/watch?v=juYUnVfUKV0",
+   "topics": [
+    "disposal_seismicity"
+   ],
+   "counties": [],
+   "states": [
+    "California",
+    "Texas"
+   ],
+   "towns": [],
+   "local_because": [
+    "state named"
+   ],
+   "elsewhere": true,
+   "found_by": [
+    "national"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-10",
+   "comments": 2,
+   "matched_on": {
+    "phrase": "earthquake",
+    "in": "title"
+   },
+   "comments_held": 2,
+   "comment_share": 0.001,
+   "dominant": false
+  },
+  {
+   "id": "npjWNXcObEA",
+   "title": "Why Did Oklahoma Start Having Earthquakes?",
+   "channel": "Barkhad Zubeir",
+   "published": "2026-12-05",
+   "url": "https://www.youtube.com/watch?v=npjWNXcObEA",
+   "topics": [
+    "disposal_seismicity"
+   ],
+   "counties": [],
+   "states": [
+    "Oklahoma"
+   ],
+   "towns": [],
+   "local_because": [
+    "state named"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "national"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-10",
+   "comments": 0,
+   "matched_on": {
+    "phrase": "earthquake",
+    "in": "title"
+   },
+   "comments_held": 0,
+   "comment_share": 0.0,
+   "dominant": false
+  },
+  {
+   "id": "qGK6pwRymTw",
+   "title": "Proposed Oklahoma nuclear research &amp; waste facility— let’s put people first over politics",
+   "channel": "Sen. Julia Kirt",
+   "published": "2026-12-04",
+   "url": "https://www.youtube.com/watch?v=qGK6pwRymTw",
+   "topics": [
+    "nuclear"
+   ],
+   "counties": [],
+   "states": [
+    "Oklahoma"
+   ],
+   "towns": [],
+   "local_because": [
+    "state named"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "national"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-10",
+   "comments": 0,
+   "matched_on": {
+    "phrase": "nuclear",
+    "in": "title"
+   },
+   "comments_held": 0,
+   "comment_share": 0.0,
+   "dominant": false
+  },
+  {
    "id": "wU4FG_lU4Y8",
    "title": "Oklahoma&#39;s Earthquake Mystery: Why Did 900+ Quakes Hit in One Year?",
    "channel": "EarthSignal",
@@ -8123,7 +8576,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "xIZ_1p3jX0k",
@@ -8148,14 +8602,15 @@
    ],
    "score": 4,
    "first_seen": "2026-12-03",
-   "comments": 1,
+   "comments": 2,
    "matched_on": {
     "phrase": "nuclear",
     "in": "title"
    },
-   "comments_held": 1,
-   "comment_share": 0.0,
-   "dominant": false
+   "comments_held": 2,
+   "comment_share": 0.001,
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "z20M_OwtNTM",
@@ -8187,7 +8642,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "dd22qO0qfbI",
@@ -8219,7 +8675,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "dbm8H2_JP3g",
@@ -8254,6 +8711,38 @@
    "comment_share": 0.0,
    "dominant": false,
    "unverified": false
+  },
+  {
+   "id": "PGPPhusw0Vs",
+   "title": "Oklahoma cities are pitching a $50 billion nuclear campus",
+   "channel": "40/29 News",
+   "published": "2026-11-24",
+   "url": "https://www.youtube.com/watch?v=PGPPhusw0Vs",
+   "topics": [
+    "nuclear"
+   ],
+   "counties": [],
+   "states": [
+    "Oklahoma"
+   ],
+   "towns": [],
+   "local_because": [
+    "state named"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "national"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-10",
+   "comments": 0,
+   "matched_on": {
+    "phrase": "nuclear",
+    "in": "title"
+   },
+   "comments_held": 0,
+   "comment_share": 0.0,
+   "dominant": false
   },
   {
    "id": "pP8EfdF0m_g",
@@ -8329,7 +8818,7 @@
     "in": "title"
    },
    "comments_held": 22,
-   "comment_share": 0.007,
+   "comment_share": 0.008,
    "dominant": false,
    "unverified": false
   },
@@ -8603,7 +9092,7 @@
     "phrase": "earthquake",
     "in": "title"
    },
-   "comments_held": 1,
+   "comments_held": 0,
    "comment_share": 0.0,
    "dominant": false
   },
@@ -8666,9 +9155,9 @@
    "first_seen": "2026-10-21",
    "comments": 221,
    "unverified": false,
-   "comments_held": 222,
-   "comment_share": 0.072,
-   "dominant": true
+   "comments_held": 0,
+   "comment_share": 0.0,
+   "dominant": false
   },
   {
    "id": "MLX9BHmrXSA",
@@ -8734,8 +9223,8 @@
     "phrase": "earthquake",
     "in": "title"
    },
-   "comments_held": 2,
-   "comment_share": 0.001,
+   "comments_held": 0,
+   "comment_share": 0.0,
    "dominant": false
   },
   {
@@ -8799,8 +9288,8 @@
     "phrase": "power line",
     "in": "title"
    },
-   "comments_held": 2,
-   "comment_share": 0.001,
+   "comments_held": 0,
+   "comment_share": 0.0,
    "dominant": false,
    "unverified": false
   },
@@ -9124,6 +9613,7 @@
    "found_by": [
     "Ada",
     "Del City",
+    "Muskogee",
     "Oklahoma City",
     "Stillwater",
     "national"
@@ -10869,7 +11359,9 @@
     "Garvin County",
     "Nowata County",
     "Oklahoma County",
-    "Osage County"
+    "Osage County",
+    "Tulsa",
+    "Tulsa County"
    ],
    "score": 4,
    "first_seen": "2026-09-14",
@@ -11429,6 +11921,38 @@
    "dominant": false
   },
   {
+   "id": "tASNUqupeEg",
+   "title": "Oklahoma went from 2 felt quakes a year to 884. Then it cut the pumping. #shorts",
+   "channel": "Cracked Buckeye",
+   "published": "2026-12-05",
+   "url": "https://www.youtube.com/watch?v=tASNUqupeEg",
+   "topics": [
+    "disposal_seismicity"
+   ],
+   "counties": [],
+   "states": [
+    "Oklahoma"
+   ],
+   "towns": [],
+   "local_because": [
+    "state named"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "national"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-10",
+   "comments": 0,
+   "matched_on": {
+    "phrase": "earthquake",
+    "in": "description"
+   },
+   "comments_held": 0,
+   "comment_share": 0.0,
+   "dominant": false
+  },
+  {
    "id": "PWmDKHSKEhw",
    "title": "11/23/2026 -- NEW MADRID SEISMIC ZONE Earthquake Swarm + rare Earthquake in Mississippi as expected!",
    "channel": "dutchsinse",
@@ -11491,7 +12015,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "Q2wxunqMedw",
@@ -11513,7 +12038,9 @@
    ],
    "elsewhere": true,
    "found_by": [
-    "Coal County"
+    "Coal County",
+    "Moore",
+    "Texas County"
    ],
    "score": 3,
    "first_seen": "2026-12-03",
@@ -11524,7 +12051,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "HE__ra-fU_Q",
@@ -11592,7 +12120,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "KAOBjNmoz4I",
@@ -12115,8 +12644,10 @@
    "elsewhere": false,
    "found_by": [
     "Creek County",
+    "Del City",
     "Delaware County",
     "McCurtain County",
+    "Oklahoma City",
     "Oklahoma County"
    ],
    "score": 3,
@@ -12514,6 +13045,42 @@
    "unverified": false,
    "comments_held": 0,
    "comment_share": 0.0,
+   "dominant": false,
+   "matched_on": {
+    "phrase": "solar farm",
+    "in": "title"
+   }
+  },
+  {
+   "id": "Mi8PxXvF2mw",
+   "title": "Tornado Destroys Solar Farm In Wheatfield Indiana 4K Drone Footage ",
+   "channel": "Timeless Aerial Photography",
+   "published": "2026-03-12",
+   "url": "https://www.youtube.com/watch?v=Mi8PxXvF2mw",
+   "topics": [
+    "solar_siting"
+   ],
+   "counties": [],
+   "states": [
+    "Indiana"
+   ],
+   "towns": [],
+   "local_because": [
+    "state named"
+   ],
+   "elsewhere": true,
+   "found_by": [
+    "Midwest City"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-10",
+   "comments": 0,
+   "matched_on": {
+    "phrase": "solar farm",
+    "in": "title"
+   },
+   "comments_held": 0,
+   "comment_share": 0.0,
    "dominant": false
   },
   {
@@ -12536,9 +13103,12 @@
    "elsewhere": true,
    "found_by": [
     "Delaware County",
+    "El Reno",
     "Harper County",
     "Major County",
-    "Marshall County"
+    "Marshall County",
+    "Moore",
+    "Texas County"
    ],
    "score": 3,
    "first_seen": "2026-11-11",
@@ -12878,10 +13448,14 @@
    "score": 3,
    "first_seen": "2026-09-14",
    "comments": 0,
-   "unverified": true,
+   "unverified": false,
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "matched_on": {
+    "phrase": "wind farm",
+    "in": "description"
+   }
   },
   {
    "id": "R_prjh--WbE",
@@ -12910,6 +13484,7 @@
     "Muskogee",
     "Muskogee County",
     "Oklahoma City",
+    "Texas County",
     "national"
    ],
    "score": 3,
@@ -13170,6 +13745,8 @@
    ],
    "elsewhere": true,
    "found_by": [
+    "Moore",
+    "Oklahoma City",
     "national"
    ],
    "score": 3,
@@ -13286,7 +13863,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "hvGHtmORDGY",
@@ -14108,6 +14686,7 @@
    ],
    "elsewhere": true,
    "found_by": [
+    "Del City",
     "national"
    ],
    "score": 2,
