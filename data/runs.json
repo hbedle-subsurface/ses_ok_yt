@@ -1,6 +1,22 @@
 {
  "runs": [
   {
+   "when": "2026-12-16T21:47:11+00:00",
+   "searches": 85,
+   "counties": 77,
+   "sweep_position": 154,
+   "sweep_total": 662,
+   "videos_seen": 1730,
+   "videos_rejected": 1519,
+   "new_videos": 14,
+   "tracked_videos": 250,
+   "new_comments": 50,
+   "refreshed_comments": 2657,
+   "expired_comments": 71,
+   "total_comments": 7248,
+   "problems": []
+  },
+  {
    "when": "2026-12-10T04:12:08+00:00",
    "searches": 85,
    "counties": 77,
@@ -317,5 +333,5 @@
    ]
   }
  ],
- "cursor": 768
+ "cursor": 816
 }
