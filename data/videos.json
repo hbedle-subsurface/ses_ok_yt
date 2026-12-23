@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:47:11+00:00",
+ "updated": "2026-12-23T19:37:54+00:00",
  "tracked": 250,
  "videos": [
   {
@@ -357,7 +357,8 @@
     "Bryan County",
     "Carter County",
     "Choctaw County",
-    "Durant"
+    "Durant",
+    "Texas County"
    ],
    "score": 9,
    "first_seen": "2026-09-16",
@@ -405,6 +406,42 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
+   "dominant": false
+  },
+  {
+   "id": "vIOgQ723tQU",
+   "title": "Tulsa Mayor Rejects Nuclear Campus Proposal",
+   "channel": "KFOR Oklahoma's News 4",
+   "published": "2026-12-17",
+   "url": "https://www.youtube.com/watch?v=vIOgQ723tQU",
+   "topics": [
+    "nuclear"
+   ],
+   "counties": [],
+   "states": [
+    "Oklahoma"
+   ],
+   "towns": [
+    "Tulsa"
+   ],
+   "local_because": [
+    "town named",
+    "state named",
+    "broadcast call letters"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "national"
+   ],
+   "score": 8,
+   "first_seen": "2026-12-23",
+   "comments": 4,
+   "matched_on": {
+    "phrase": "nuclear",
+    "in": "title"
+   },
+   "comments_held": 4,
+   "comment_share": 0.001,
    "dominant": false
   },
   {
@@ -722,6 +759,7 @@
    ],
    "elsewhere": true,
    "found_by": [
+    "Texas County",
     "national"
    ],
    "score": 8,
@@ -970,7 +1008,8 @@
     "Okfuskee County",
     "Oklahoma County",
     "Payne County",
-    "Pottawatomie County"
+    "Pottawatomie County",
+    "Seminole County"
    ],
    "score": 8,
    "first_seen": "2026-09-16",
@@ -1090,7 +1129,11 @@
    "unverified": false,
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "matched_on": {
+    "phrase": "wind turbine",
+    "in": "title"
+   }
   },
   {
    "id": "KUZ_AZDsAcc",
@@ -1335,6 +1378,7 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Rogers County",
     "Tulsa",
     "national"
    ],
@@ -1415,7 +1459,11 @@
    "unverified": false,
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "matched_on": {
+    "phrase": "wind turbine",
+    "in": "title"
+   }
   },
   {
    "id": "H1NX4KvXkL4",
@@ -1594,7 +1642,8 @@
    "elsewhere": false,
    "found_by": [
     "Cimarron County",
-    "Delaware County"
+    "Delaware County",
+    "Texas County"
    ],
    "score": 7,
    "first_seen": "2026-12-16",
@@ -1605,7 +1654,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "p_5jfDYBKtk",
@@ -1627,6 +1677,7 @@
    "elsewhere": false,
    "found_by": [
     "Cimarron County",
+    "McClain County",
     "national"
    ],
    "score": 7,
@@ -1638,7 +1689,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "8jiftIseICI",
@@ -1664,7 +1716,12 @@
    "elsewhere": false,
    "found_by": [
     "Beaver County",
-    "Delaware County"
+    "Delaware County",
+    "Noble County",
+    "Oklahoma County",
+    "Osage County",
+    "Pawnee County",
+    "Payne County"
    ],
    "score": 7,
    "first_seen": "2026-12-16",
@@ -1675,7 +1732,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "lDR3xBtYVi0",
@@ -1740,8 +1798,8 @@
    "first_seen": "2026-09-16",
    "comments": 26,
    "unverified": false,
-   "comments_held": 28,
-   "comment_share": 0.01,
+   "comments_held": 26,
+   "comment_share": 0.009,
    "dominant": false,
    "matched_on": {
     "phrase": "solar farm",
@@ -2059,7 +2117,11 @@
    "unverified": false,
    "comments_held": 1,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "matched_on": {
+    "phrase": "wind turbine",
+    "in": "title"
+   }
   },
   {
    "id": "__osWONxzis",
@@ -2471,7 +2533,8 @@
    "elsewhere": false,
    "found_by": [
     "Adair County",
-    "Cherokee County"
+    "Cherokee County",
+    "Sequoyah County"
    ],
    "score": 7,
    "first_seen": "2026-12-16",
@@ -2483,7 +2546,8 @@
    "comments_off": true,
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "M9hfS09MH8Q",
@@ -2643,7 +2707,9 @@
    "elsewhere": false,
    "found_by": [
     "Craig County",
-    "Tulsa"
+    "Nowata County",
+    "Tulsa",
+    "Tulsa County"
    ],
    "score": 7,
    "first_seen": "2026-09-29",
@@ -2878,6 +2944,7 @@
     "Okfuskee County",
     "Okmulgee County",
     "Pittsburg County",
+    "Sequoyah County",
     "Tulsa",
     "Wagoner County"
    ],
@@ -2922,7 +2989,11 @@
    "unverified": false,
    "comments_held": 4,
    "comment_share": 0.001,
-   "dominant": false
+   "dominant": false,
+   "matched_on": {
+    "phrase": "wind farm",
+    "in": "title"
+   }
   },
   {
    "id": "x5lFLr4-6d4",
@@ -3251,6 +3322,10 @@
    "found_by": [
     "Cimarron County",
     "El Reno",
+    "Murray County",
+    "Nowata County",
+    "Oklahoma County",
+    "Osage County",
     "national"
    ],
    "score": 7,
@@ -3328,6 +3403,43 @@
    "unverified": false,
    "comments_held": 1,
    "comment_share": 0.0,
+   "dominant": false,
+   "matched_on": {
+    "phrase": "wind farm",
+    "in": "title"
+   }
+  },
+  {
+   "id": "MJIvmOIDI0I",
+   "title": "Federal Judge Orders Removal Of Wind Farm In Osage County",
+   "channel": "News On 6/KOTV",
+   "published": "2024-01-06",
+   "url": "https://www.youtube.com/watch?v=MJIvmOIDI0I",
+   "topics": [
+    "wind_siting"
+   ],
+   "counties": [
+    "Osage County"
+   ],
+   "states": [],
+   "towns": [],
+   "local_because": [
+    "county named",
+    "broadcast call letters"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "Osage County"
+   ],
+   "score": 7,
+   "first_seen": "2026-12-23",
+   "comments": 26,
+   "matched_on": {
+    "phrase": "wind farm",
+    "in": "title"
+   },
+   "comments_held": 26,
+   "comment_share": 0.009,
    "dominant": false
   },
   {
@@ -3503,7 +3615,7 @@
     "in": "title"
    },
    "comments_held": 35,
-   "comment_share": 0.013,
+   "comment_share": 0.012,
    "dominant": false,
    "unverified": false
   },
@@ -3538,7 +3650,8 @@
    },
    "comments_held": 17,
    "comment_share": 0.006,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "QeZsB-E0lVs",
@@ -3571,7 +3684,8 @@
    },
    "comments_held": 6,
    "comment_share": 0.002,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "WjcL6Mjuikc",
@@ -4142,6 +4256,40 @@
    "dominant": false
   },
   {
+   "id": "3ZbkwU2zIFo",
+   "title": "WATCH: Sky 5 shows crash involving truck carrying wind turbine blade crashes in OKC",
+   "channel": "KOCO 5 News",
+   "published": "2026-06-29",
+   "url": "https://www.youtube.com/watch?v=3ZbkwU2zIFo",
+   "topics": [
+    "wind_siting"
+   ],
+   "counties": [],
+   "states": [
+    "Oklahoma"
+   ],
+   "towns": [],
+   "local_because": [
+    "state named",
+    "broadcast call letters"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "McClain County",
+    "Texas County"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-23",
+   "comments": 10,
+   "matched_on": {
+    "phrase": "wind turbine",
+    "in": "title"
+   },
+   "comments_held": 10,
+   "comment_share": 0.004,
+   "dominant": false
+  },
+  {
    "id": "FBow88cJorE",
    "title": "Downed power lines blocks area near Bryant and I-240 in OKC",
    "channel": "KOCO 5 News",
@@ -4449,6 +4597,8 @@
     "Blaine County",
     "Caddo County",
     "Custer County",
+    "Oklahoma County",
+    "Washita County",
     "Weatherford"
    ],
    "score": 6,
@@ -4759,7 +4909,7 @@
     "in": "title"
    },
    "comments_held": 7,
-   "comment_share": 0.003,
+   "comment_share": 0.002,
    "dominant": false
   },
   {
@@ -5385,14 +5535,14 @@
    ],
    "score": 6,
    "first_seen": "2026-09-14",
-   "comments": 29,
+   "comments": 31,
    "unverified": false,
    "matched_on": {
     "phrase": "geothermal",
     "in": "title"
    },
-   "comments_held": 29,
-   "comment_share": 0.01,
+   "comments_held": 31,
+   "comment_share": 0.011,
    "dominant": false
   },
   {
@@ -5426,7 +5576,9 @@
     "Custer County",
     "Dewey County",
     "Ellis County",
+    "Love County",
     "Oklahoma County",
+    "Washita County",
     "Weatherford"
    ],
    "score": 6,
@@ -5871,6 +6023,7 @@
     "Pittsburg County",
     "Pontotoc County",
     "Pottawatomie County",
+    "Seminole County",
     "national"
    ],
    "score": 6,
@@ -5943,6 +6096,7 @@
    "found_by": [
     "McIntosh County",
     "Tulsa",
+    "Tulsa County",
     "national"
    ],
    "score": 6,
@@ -6051,7 +6205,8 @@
     "Okmulgee County",
     "Pittsburg County",
     "Pontotoc County",
-    "Pottawatomie County"
+    "Pottawatomie County",
+    "Seminole County"
    ],
    "score": 6,
    "first_seen": "2026-09-23",
@@ -6059,7 +6214,11 @@
    "unverified": false,
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "matched_on": {
+    "phrase": "wind turbine",
+    "in": "title"
+   }
   },
   {
    "id": "GKsXPddIdBU",
@@ -6447,7 +6606,8 @@
    "elsewhere": false,
    "found_by": [
     "Canadian County",
-    "Cleveland County"
+    "Cleveland County",
+    "McClain County"
    ],
    "score": 6,
    "first_seen": "2026-12-16",
@@ -6458,7 +6618,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "VdOO772eS9Q",
@@ -6557,15 +6718,17 @@
     "Delaware County",
     "El Reno",
     "Guymon",
+    "Nowata County",
     "Oklahoma County",
-    "Osage County"
+    "Osage County",
+    "Texas County"
    ],
    "score": 6,
    "first_seen": "2026-09-16",
-   "comments": 634,
+   "comments": 639,
    "unverified": false,
-   "comments_held": 635,
-   "comment_share": 0.228,
+   "comments_held": 641,
+   "comment_share": 0.227,
    "dominant": true,
    "matched_on": {
     "phrase": "wind farm",
@@ -6706,6 +6869,41 @@
    "unverified": false
   },
   {
+   "id": "xuX2WFQokUE",
+   "title": "Landowner speaks against proposed high-voltage line that would run through Ottawa County land",
+   "channel": "The Oklahoman",
+   "published": "2026-11-11",
+   "url": "https://www.youtube.com/watch?v=xuX2WFQokUE",
+   "topics": [
+    "transmission"
+   ],
+   "counties": [
+    "Ottawa County"
+   ],
+   "states": [
+    "Oklahoma"
+   ],
+   "towns": [],
+   "local_because": [
+    "county named",
+    "state named"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "national"
+   ],
+   "score": 5,
+   "first_seen": "2026-12-23",
+   "comments": 0,
+   "matched_on": {
+    "phrase": "transmission line",
+    "in": "description"
+   },
+   "comments_held": 0,
+   "comment_share": 0.0,
+   "dominant": false
+  },
+  {
    "id": "89uDjx32BQY",
    "title": "Here’s What California Is Learning From Solar Panels Built Over Irrigation Canals",
    "channel": "KQED News",
@@ -6729,14 +6927,14 @@
    ],
    "score": 5,
    "first_seen": "2026-10-28",
-   "comments": 741,
+   "comments": 736,
    "unverified": false,
    "matched_on": {
     "phrase": "irrigation canal",
     "in": "title"
    },
-   "comments_held": 811,
-   "comment_share": 0.291,
+   "comments_held": 799,
+   "comment_share": 0.283,
    "dominant": true
   },
   {
@@ -6766,7 +6964,7 @@
     "in": "title"
    },
    "comments_held": 83,
-   "comment_share": 0.03,
+   "comment_share": 0.029,
    "dominant": false,
    "unverified": false
   },
@@ -7127,13 +7325,13 @@
    ],
    "score": 5,
    "first_seen": "2026-11-11",
-   "comments": 29,
+   "comments": 30,
    "matched_on": {
     "phrase": "power line",
     "in": "title"
    },
-   "comments_held": 29,
-   "comment_share": 0.01,
+   "comments_held": 30,
+   "comment_share": 0.011,
    "dominant": false,
    "unverified": false
   },
@@ -7168,7 +7366,7 @@
    "comments": 623,
    "unverified": false,
    "comments_held": 625,
-   "comment_share": 0.224,
+   "comment_share": 0.221,
    "dominant": true,
    "matched_on": {
     "phrase": "solar farm",
@@ -7585,6 +7783,42 @@
    "unverified": false
   },
   {
+   "id": "H8qwGfmvM6E",
+   "title": "Does Your County (TX) Produce More Wind Energy Than The Entire State of California? 💨⚡️",
+   "channel": "SweetwaterOkie",
+   "published": "2025-10-24",
+   "url": "https://www.youtube.com/watch?v=H8qwGfmvM6E",
+   "topics": [
+    "wind_siting"
+   ],
+   "counties": [
+    "Your County",
+    "Nolan County"
+   ],
+   "states": [
+    "California"
+   ],
+   "towns": [],
+   "local_because": [
+    "county named elsewhere",
+    "state named"
+   ],
+   "elsewhere": true,
+   "found_by": [
+    "Texas County"
+   ],
+   "score": 5,
+   "first_seen": "2026-12-23",
+   "comments": 11,
+   "matched_on": {
+    "phrase": "wind energy",
+    "in": "title"
+   },
+   "comments_held": 11,
+   "comment_share": 0.004,
+   "dominant": false
+  },
+  {
    "id": "GfTlJveyGak",
    "title": "Hornet Solar using sheep for solar grazing",
    "channel": "KAMR Local 4 News",
@@ -7642,7 +7876,7 @@
     "phrase": "solar canal",
     "in": "title"
    },
-   "comments_held": 1,
+   "comments_held": 0,
    "comment_share": 0.0,
    "dominant": false
   },
@@ -7667,7 +7901,7 @@
    ],
    "score": 5,
    "first_seen": "2026-09-14",
-   "comments": 18,
+   "comments": 19,
    "unverified": false,
    "matched_on": {
     "phrase": "solar canal",
@@ -7922,7 +8156,9 @@
     "Caddo County",
     "Comanche County",
     "Garvin County",
-    "Grady County"
+    "Grady County",
+    "McClain County",
+    "Stephens County"
    ],
    "score": 5,
    "first_seen": "2026-09-16",
@@ -8091,7 +8327,11 @@
    "unverified": false,
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "matched_on": {
+    "phrase": "wind farm",
+    "in": "title"
+   }
   },
   {
    "id": "Y3GSutACVLs",
@@ -8333,7 +8573,8 @@
    },
    "comments_held": 16,
    "comment_share": 0.006,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "Tjcrx_3tofs",
@@ -8498,6 +8739,37 @@
    "comments": 0,
    "unverified": true,
    "comments_held": 0,
+   "comment_share": 0.0,
+   "dominant": false
+  },
+  {
+   "id": "mlpqhKM2kCs",
+   "title": "Shidler Public School District Worried About Funding After Wind Farm Court Ruling",
+   "channel": "News On 6/KOTV",
+   "published": "2024-02-14",
+   "url": "https://www.youtube.com/watch?v=mlpqhKM2kCs",
+   "topics": [
+    "wind_siting"
+   ],
+   "counties": [],
+   "states": [],
+   "towns": [],
+   "local_because": [
+    "broadcast call letters"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "Kay County",
+    "Osage County"
+   ],
+   "score": 5,
+   "first_seen": "2026-12-23",
+   "comments": 1,
+   "matched_on": {
+    "phrase": "wind farm",
+    "in": "title"
+   },
+   "comments_held": 1,
    "comment_share": 0.0,
    "dominant": false
   },
@@ -8730,6 +9002,70 @@
    "dominant": false
   },
   {
+   "id": "IApmuY8acxM",
+   "title": "Oklahoma’s Nuclear Energy Plan: $50 Billion and 25,000 Jobs #shorts",
+   "channel": "Jake for the State",
+   "published": "2026-12-17",
+   "url": "https://www.youtube.com/watch?v=IApmuY8acxM",
+   "topics": [
+    "nuclear"
+   ],
+   "counties": [],
+   "states": [
+    "Oklahoma"
+   ],
+   "towns": [],
+   "local_because": [
+    "state named"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "national"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-23",
+   "comments": 0,
+   "matched_on": {
+    "phrase": "nuclear",
+    "in": "title"
+   },
+   "comments_held": 0,
+   "comment_share": 0.0,
+   "dominant": false
+  },
+  {
+   "id": "Q_A6hmV3FtY",
+   "title": "The Future of Energy and the Nuclear Transformation",
+   "channel": "Oklahoma's Own",
+   "published": "2026-12-17",
+   "url": "https://www.youtube.com/watch?v=Q_A6hmV3FtY",
+   "topics": [
+    "nuclear"
+   ],
+   "counties": [],
+   "states": [
+    "Oklahoma"
+   ],
+   "towns": [],
+   "local_because": [
+    "state named"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "national"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-23",
+   "comments": 0,
+   "matched_on": {
+    "phrase": "nuclear",
+    "in": "title"
+   },
+   "comments_held": 0,
+   "comment_share": 0.0,
+   "dominant": false
+  },
+  {
    "id": "PqOM0XppN7E",
    "title": "Why Oklahoma Could Become America’s Next Nuclear Energy Hub",
    "channel": "Behind the World Media",
@@ -8759,7 +9095,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "NvqQn9F8_QE",
@@ -8858,8 +9195,8 @@
     "phrase": "earthquake",
     "in": "title"
    },
-   "comments_held": 2,
-   "comment_share": 0.001,
+   "comments_held": 0,
+   "comment_share": 0.0,
    "dominant": false,
    "unverified": false
   },
@@ -8930,6 +9267,38 @@
    "unverified": false
   },
   {
+   "id": "zGiM4mjcwVQ",
+   "title": "Can Drilling Wastewater Cause Earthquakes? #Shorts",
+   "channel": "Strange Earth Briefings",
+   "published": "2026-12-04",
+   "url": "https://www.youtube.com/watch?v=zGiM4mjcwVQ",
+   "topics": [
+    "disposal_seismicity"
+   ],
+   "counties": [],
+   "states": [
+    "Oklahoma"
+   ],
+   "towns": [],
+   "local_because": [
+    "state named"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "national"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-23",
+   "comments": 0,
+   "matched_on": {
+    "phrase": "earthquake",
+    "in": "title"
+   },
+   "comments_held": 0,
+   "comment_share": 0.0,
+   "dominant": false
+  },
+  {
    "id": "wU4FG_lU4Y8",
    "title": "Oklahoma&#39;s Earthquake Mystery: Why Did 900+ Quakes Hit in One Year?",
    "channel": "EarthSignal",
@@ -8990,8 +9359,8 @@
     "phrase": "nuclear",
     "in": "title"
    },
-   "comments_held": 2,
-   "comment_share": 0.001,
+   "comments_held": 0,
+   "comment_share": 0.0,
    "dominant": false,
    "unverified": false
   },
@@ -9024,9 +9393,10 @@
     "phrase": "wind turbine",
     "in": "title"
    },
-   "comments_held": 5,
-   "comment_share": 0.002,
-   "dominant": false
+   "comments_held": 0,
+   "comment_share": 0.0,
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "z20M_OwtNTM",
@@ -9194,7 +9564,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "pP8EfdF0m_g",
@@ -10726,6 +11097,39 @@
    "unverified": false
   },
   {
+   "id": "-BkCN6QPbfU",
+   "title": "Osage Wind Farm Drive 🌾💨 | Oklahoma’s Hidden Scenic Route!",
+   "channel": "Madi's Travels",
+   "published": "2026-05-03",
+   "url": "https://www.youtube.com/watch?v=-BkCN6QPbfU",
+   "topics": [
+    "wind_siting"
+   ],
+   "counties": [],
+   "states": [
+    "Oklahoma"
+   ],
+   "towns": [],
+   "local_because": [
+    "state named"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "Oklahoma County",
+    "Osage County"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-23",
+   "comments": 0,
+   "matched_on": {
+    "phrase": "wind farm",
+    "in": "title"
+   },
+   "comments_held": 0,
+   "comment_share": 0.0,
+   "dominant": false
+  },
+  {
    "id": "B4rAaqbjrRE",
    "title": "10/14/24 Damaging Earthquakes Continue In Oklahoma Nearly a Decade After Peak Wastewater Injection",
    "channel": "Geological Society of Minnesota",
@@ -11298,7 +11702,8 @@
    "published": "2025-07-11",
    "url": "https://www.youtube.com/watch?v=TxSS6He2EyY",
    "topics": [
-    "solar_siting"
+    "solar_siting",
+    "wind_siting"
    ],
    "counties": [],
    "states": [
@@ -11320,7 +11725,11 @@
    "unverified": false,
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "matched_on": {
+    "phrase": "wind farm",
+    "in": "description"
+   }
   },
   {
    "id": "piMd4dPmHg4",
@@ -11611,7 +12020,8 @@
    "elsewhere": false,
    "found_by": [
     "Delaware County",
-    "Osage County"
+    "Osage County",
+    "Washington County"
    ],
    "score": 4,
    "first_seen": "2026-09-23",
@@ -11818,6 +12228,7 @@
     "Carter County",
     "Garvin County",
     "Guymon",
+    "Murray County",
     "Nowata County",
     "Oklahoma County",
     "Osage County",
@@ -11898,7 +12309,11 @@
    "unverified": false,
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "matched_on": {
+    "phrase": "wind turbine",
+    "in": "title"
+   }
   },
   {
    "id": "Lp1q4jepd74",
@@ -12411,7 +12826,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "uF5AYMRS_YM",
@@ -12441,6 +12857,72 @@
    "matched_on": {
     "phrase": "solar canal",
     "in": "title"
+   },
+   "comments_held": 0,
+   "comment_share": 0.0,
+   "dominant": false,
+   "unverified": false
+  },
+  {
+   "id": "vEWociJ1guw",
+   "title": "Oklahoma’s darkest skies could be changed forever",
+   "channel": "The Colony",
+   "published": "2026-12-15",
+   "url": "https://www.youtube.com/watch?v=vEWociJ1guw",
+   "topics": [
+    "wind_siting"
+   ],
+   "counties": [],
+   "states": [
+    "Oklahoma"
+   ],
+   "towns": [],
+   "local_because": [
+    "state named"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "Oklahoma County"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-23",
+   "comments": 0,
+   "matched_on": {
+    "phrase": "wind turbine",
+    "in": "description"
+   },
+   "comments_held": 0,
+   "comment_share": 0.0,
+   "dominant": false
+  },
+  {
+   "id": "5ijEOeqck5g",
+   "title": "What to know about the data center power provider coming to Oklahoma’s panhandle",
+   "channel": "KOSURadio",
+   "published": "2026-12-10",
+   "url": "https://www.youtube.com/watch?v=5ijEOeqck5g",
+   "topics": [
+    "wind_siting"
+   ],
+   "counties": [],
+   "states": [
+    "Oklahoma"
+   ],
+   "towns": [],
+   "local_because": [
+    "state named"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "McClain County",
+    "Oklahoma County"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-23",
+   "comments": 0,
+   "matched_on": {
+    "phrase": "wind energy",
+    "in": "description"
    },
    "comments_held": 0,
    "comment_share": 0.0,
@@ -13046,6 +13528,38 @@
    "first_seen": "2026-09-14",
    "comments": 0,
    "unverified": true,
+   "comments_held": 0,
+   "comment_share": 0.0,
+   "dominant": false
+  },
+  {
+   "id": "5D-IAnObrsc",
+   "title": "Why Is Oklahoma Powering Google’s Lincoln Data Center? | Why It Matters",
+   "channel": "Dan Parsons Show",
+   "published": "2026-08-24",
+   "url": "https://www.youtube.com/watch?v=5D-IAnObrsc",
+   "topics": [
+    "wind_siting"
+   ],
+   "counties": [],
+   "states": [
+    "Oklahoma"
+   ],
+   "towns": [],
+   "local_because": [
+    "state named"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "Lincoln County"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-23",
+   "comments": 0,
+   "matched_on": {
+    "phrase": "wind energy",
+    "in": "description"
+   },
    "comments_held": 0,
    "comment_share": 0.0,
    "dominant": false
@@ -14108,7 +14622,8 @@
    ],
    "elsewhere": true,
    "found_by": [
-    "Jefferson County"
+    "Jefferson County",
+    "Washington County"
    ],
    "score": 3,
    "first_seen": "2026-09-23",
@@ -14116,7 +14631,11 @@
    "unverified": false,
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "matched_on": {
+    "phrase": "wind turbine",
+    "in": "title"
+   }
   },
   {
    "id": "bSElXwWpHfM",
@@ -14482,6 +15001,7 @@
    "found_by": [
     "Canadian County",
     "Cleveland County",
+    "McClain County",
     "national"
    ],
    "score": 3,
@@ -14662,7 +15182,8 @@
    },
    "comments_held": 0,
    "comment_share": 0.0,
-   "dominant": false
+   "dominant": false,
+   "unverified": false
   },
   {
    "id": "otoclEKyiDc",
@@ -14810,7 +15331,8 @@
    "elsewhere": false,
    "found_by": [
     "Comanche County",
-    "Kiowa County"
+    "Kiowa County",
+    "Tillman County"
    ],
    "score": 3,
    "first_seen": "2026-09-16",
